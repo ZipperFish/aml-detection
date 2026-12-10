@@ -1,0 +1,30 @@
+# Raw and processed datasets
+data/raw/*
+data/processed/
+
+# Trained models
+models/
+
+# Database files
+*.duckdb
+*.duckdb.wal
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# macOS system files
+.DS_Store
+
