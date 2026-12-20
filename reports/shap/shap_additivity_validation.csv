@@ -1,0 +1,3 @@
+sample,observations,mean_absolute_error,maximum_absolute_error,additivity_verified
+Global Sample,5000,3.1294421e-06,2.4795532e-05,True
+Outcome Sample,400,2.3584998e-06,1.4305115e-05,True

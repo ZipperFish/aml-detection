@@ -1,0 +1,32 @@
+{
+    "selected_model": "Optimized Enhanced XGBoost",
+    "original_predictors": 25,
+    "transformed_predictors": 59,
+    "classification_threshold": 0.9911572933197021,
+    "global_shap_observations": 5000,
+    "outcome_shap_observations": 400,
+    "historical_behavioral_importance_pct": 63.173118591308594,
+    "transaction_level_importance_pct": 36.826881408691406,
+    "behavioral_features_in_top_ten": 8,
+    "most_influential_feature": "previous_counterparty_count",
+    "highest_mean_absolute_shap": 2.581153631210327,
+    "individual_explanations": 4,
+    "interaction_observations": 200,
+    "unique_feature_interactions": 1711,
+    "behavioral_interactions_in_top_fifteen": 13,
+    "strongest_interaction": {
+        "feature_1": "previous_counterparty_count",
+        "feature_2": "payment_format_ACH",
+        "mean_absolute_pair_interaction": 0.6912958025932312
+    },
+    "limitations": [
+        "Synthetic financial transaction dataset.",
+        "Global sample contains only one laundering transaction.",
+        "Outcome-balanced sample is not population representative.",
+        "SHAP contributions are expressed on the raw margin scale.",
+        "Feature attributions may be affected by correlated predictors.",
+        "SHAP associations do not establish causality.",
+        "Interaction analysis is exploratory and sample dependent.",
+        "Model scores are not calibrated probabilities."
+    ]
+}

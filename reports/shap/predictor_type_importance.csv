@@ -1,0 +1,3 @@
+predictor_type,transformed_features,total_mean_absolute_shap,importance_share_pct
+Historical Behavioral,15,9.608767,63.17312
+Transaction-Level,44,5.601447,36.82688

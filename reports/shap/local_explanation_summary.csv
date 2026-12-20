@@ -1,0 +1,5 @@
+outcome,transaction_id,actual_label,predicted_label,prediction_score,raw_margin,threshold_margin
+True Positive,3469183,1,1,0.99982893,8.673658,4.719280228212683
+False Positive,4935742,0,1,0.99588287,5.48846,4.719280228212683
+False Negative,4456275,1,0,0.31136465,-0.79374737,4.719280228212683
+True Negative,4308857,0,0,2.9204034e-06,-12.743788,4.719280228212683

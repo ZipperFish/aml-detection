@@ -1,0 +1,7 @@
+feature_group,transformed_features,total_mean_absolute_shap,importance_share_pct,predictor_type
+Sender Historical Behavior,7,4.435568,29.161772,Historical Behavioral
+Transaction Characteristics,7,2.6548254,17.45423,Transaction-Level
+Receiver Historical Behavior,7,2.5920453,17.04148,Historical Behavioral
+Counterparty History,1,2.5811536,16.96987,Historical Behavioral
+Payment Format,7,2.159154,14.195422,Transaction-Level
+Currency Characteristics,30,0.78746766,5.1772294,Transaction-Level

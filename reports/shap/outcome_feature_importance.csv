@@ -1,0 +1,237 @@
+outcome,feature,mean_absolute_shap,mean_signed_shap
+True Positive,log_amount_paid,0.4191295,0.013954994
+True Positive,log_amount_received,0.40669388,0.21208586
+True Positive,transaction_hour,0.31485516,-0.2053321
+True Positive,day_of_week,0.87585205,0.01331391
+True Positive,same_bank,0.009065112,0.005476358
+True Positive,same_account,0.10319376,0.10319376
+True Positive,cross_currency,0.01594678,0.01594678
+True Positive,sender_count_1h,0.23176894,-0.23176894
+True Positive,sender_count_24h,0.1691563,0.004224594
+True Positive,sender_historical_count,0.5998809,0.5715533
+True Positive,sender_log_avg_amount,1.9983401,1.616994
+True Positive,sender_log_recency,0.83943105,0.81861335
+True Positive,receiver_count_1h,0.2437629,0.23740919
+True Positive,receiver_count_24h,0.187922,-0.12879783
+True Positive,receiver_historical_count,1.0699952,0.7256895
+True Positive,receiver_log_avg_amount,0.53923744,-0.4972944
+True Positive,receiver_log_recency,0.30967394,0.04982887
+True Positive,previous_counterparty_count,1.5299351,1.4415492
+True Positive,sender_has_history,0.18091658,0.18091658
+True Positive,receiver_has_history,0.00082070014,-0.00037668587
+True Positive,sender_has_currency_history,0.50574225,0.4456237
+True Positive,receiver_has_currency_history,0.004696393,0.001717187
+True Positive,payment_format_ACH,2.9519024,2.9519024
+True Positive,payment_format_Bitcoin,0.002575495,-0.002575495
+True Positive,payment_format_Cash,0.042170674,0.037638508
+True Positive,payment_format_Cheque,0.122913465,0.1228247
+True Positive,payment_format_Credit Card,0.13455844,0.13455844
+True Positive,payment_format_Reinvestment,0.05181158,0.05181158
+True Positive,payment_format_Wire,0.0018362048,0.0018362048
+True Positive,payment_currency_Australian Dollar,0.028162869,-0.0029611874
+True Positive,payment_currency_Bitcoin,0.005934002,-0.005934002
+True Positive,payment_currency_Brazil Real,0.005134145,-0.0046521504
+True Positive,payment_currency_Canadian Dollar,0.006280807,0.0028148545
+True Positive,payment_currency_Euro,0.064913355,-0.03907324
+True Positive,payment_currency_Mexican Peso,0.0147089185,-0.013545156
+True Positive,payment_currency_Ruble,0.0049577625,-0.001995406
+True Positive,payment_currency_Rupee,0.012446401,-0.0047262367
+True Positive,payment_currency_Saudi Riyal,0.31737396,0.26605216
+True Positive,payment_currency_Shekel,0.010830188,0.0021932474
+True Positive,payment_currency_Swiss Franc,0.024844218,-0.02075822
+True Positive,payment_currency_UK Pound,0.026785428,0.006453246
+True Positive,payment_currency_US Dollar,0.07187174,-0.032612074
+True Positive,payment_currency_Yen,0.028980494,-0.028127586
+True Positive,payment_currency_Yuan,0.027488768,-0.01127483
+True Positive,receiving_currency_Australian Dollar,0.017835872,-0.0014642819
+True Positive,receiving_currency_Bitcoin,0.001485161,-0.001485161
+True Positive,receiving_currency_Brazil Real,0.0020914816,0.0012471081
+True Positive,receiving_currency_Canadian Dollar,0.0056102155,0.0008666153
+True Positive,receiving_currency_Euro,0.051395345,-0.011304333
+True Positive,receiving_currency_Mexican Peso,0.01720273,-0.0061541796
+True Positive,receiving_currency_Ruble,0.0144688,-0.002575972
+True Positive,receiving_currency_Rupee,0.0073734927,-0.005433872
+True Positive,receiving_currency_Saudi Riyal,0.14239606,0.11789951
+True Positive,receiving_currency_Shekel,0.028357869,0.012448519
+True Positive,receiving_currency_Swiss Franc,0.03108946,-0.018296653
+True Positive,receiving_currency_UK Pound,0.0036725223,0.0020011808
+True Positive,receiving_currency_US Dollar,0.0643224,-0.025163405
+True Positive,receiving_currency_Yen,0.048776615,-0.03765433
+True Positive,receiving_currency_Yuan,0.022169542,-0.008317235
+False Positive,log_amount_paid,0.3752741,-0.047105547
+False Positive,log_amount_received,0.38687515,-0.02909203
+False Positive,transaction_hour,0.29389262,-0.22416666
+False Positive,day_of_week,0.7824302,0.47411063
+False Positive,same_bank,0.014762417,0.0029418147
+False Positive,same_account,0.09984534,0.09984534
+False Positive,cross_currency,0.01595912,0.01595912
+False Positive,sender_count_1h,0.18020846,-0.17843862
+False Positive,sender_count_24h,0.15709072,0.08395973
+False Positive,sender_historical_count,0.29338145,0.10281576
+False Positive,sender_log_avg_amount,0.9139679,-0.07687373
+False Positive,sender_log_recency,0.55173916,0.42431003
+False Positive,receiver_count_1h,0.26422974,0.2294315
+False Positive,receiver_count_24h,0.17190376,-0.10490413
+False Positive,receiver_historical_count,0.9395199,0.7235554
+False Positive,receiver_log_avg_amount,0.4498835,-0.2538892
+False Positive,receiver_log_recency,0.34038675,0.08714062
+False Positive,previous_counterparty_count,1.5490047,1.4540677
+False Positive,sender_has_history,0.047183372,0.03994083
+False Positive,receiver_has_history,0.00018993777,5.0374278e-05
+False Positive,sender_has_currency_history,0.15458304,-0.03899459
+False Positive,receiver_has_currency_history,0.004599761,0.004051119
+False Positive,payment_format_ACH,2.685038,2.685038
+False Positive,payment_format_Bitcoin,0.0027885989,-0.0027885989
+False Positive,payment_format_Cash,0.043278188,0.041824173
+False Positive,payment_format_Cheque,0.14851904,0.14851904
+False Positive,payment_format_Credit Card,0.13407427,0.13407427
+False Positive,payment_format_Reinvestment,0.05103217,0.05103217
+False Positive,payment_format_Wire,0.0018158774,0.0018158774
+False Positive,payment_currency_Australian Dollar,0.005067796,-0.0016553588
+False Positive,payment_currency_Bitcoin,0.006911725,-0.006911725
+False Positive,payment_currency_Brazil Real,0.0033229417,-0.0026448802
+False Positive,payment_currency_Canadian Dollar,0.0046878057,0.0023053717
+False Positive,payment_currency_Euro,0.05669708,-0.02996906
+False Positive,payment_currency_Mexican Peso,0.0063972296,-0.0031360146
+False Positive,payment_currency_Ruble,0.0052997917,-0.001496686
+False Positive,payment_currency_Rupee,0.013871007,-0.0051145
+False Positive,payment_currency_Saudi Riyal,0.23725365,0.17349678
+False Positive,payment_currency_Shekel,0.019073442,-0.008115793
+False Positive,payment_currency_Swiss Franc,0.013708179,-0.0040643485
+False Positive,payment_currency_UK Pound,0.01512825,0.015109437
+False Positive,payment_currency_US Dollar,0.082035035,-0.059439164
+False Positive,payment_currency_Yen,0.014590425,-0.011164596
+False Positive,payment_currency_Yuan,0.04905612,-0.029497795
+False Positive,receiving_currency_Australian Dollar,0.011936977,0.0009982425
+False Positive,receiving_currency_Bitcoin,0.001316358,-0.001316358
+False Positive,receiving_currency_Brazil Real,0.0018522326,0.0015259397
+False Positive,receiving_currency_Canadian Dollar,0.003947339,0.002644569
+False Positive,receiving_currency_Euro,0.045534216,-0.03026574
+False Positive,receiving_currency_Mexican Peso,0.011859492,0.0066752494
+False Positive,receiving_currency_Ruble,0.012640651,0.00037536834
+False Positive,receiving_currency_Rupee,0.009393898,-0.005114647
+False Positive,receiving_currency_Saudi Riyal,0.11190824,0.08313313
+False Positive,receiving_currency_Shekel,0.036563937,-0.0052926783
+False Positive,receiving_currency_Swiss Franc,0.018378578,0.0010497264
+False Positive,receiving_currency_UK Pound,0.0044254134,0.0038321873
+False Positive,receiving_currency_US Dollar,0.07356094,-0.03151052
+False Positive,receiving_currency_Yen,0.024941573,-0.013875833
+False Positive,receiving_currency_Yuan,0.041306853,-0.028149905
+False Negative,log_amount_paid,0.61312956,-0.46185905
+False Negative,log_amount_received,0.5681156,-0.33877566
+False Negative,transaction_hour,0.54959923,-0.51398814
+False Negative,day_of_week,0.65401953,-0.24075942
+False Negative,same_bank,0.013888853,0.0019284838
+False Negative,same_account,0.08000492,0.08000492
+False Negative,cross_currency,0.013120369,0.013120369
+False Negative,sender_count_1h,0.30341873,-0.3005242
+False Negative,sender_count_24h,0.2956185,-0.19165319
+False Negative,sender_historical_count,0.31932896,-0.009009292
+False Negative,sender_log_avg_amount,1.1288843,-0.7354011
+False Negative,sender_log_recency,0.44577786,-0.01812148
+False Negative,receiver_count_1h,0.2973775,-0.033031493
+False Negative,receiver_count_24h,0.24952155,-0.21690923
+False Negative,receiver_historical_count,0.64202744,0.011734342
+False Negative,receiver_log_avg_amount,0.7461186,-0.70714056
+False Negative,receiver_log_recency,0.60441124,-0.49444076
+False Negative,previous_counterparty_count,1.577121,0.3515466
+False Negative,sender_has_history,0.034779504,0.026841778
+False Negative,receiver_has_history,0.00027486644,0.00011162349
+False Negative,sender_has_currency_history,0.12115127,-0.07222044
+False Negative,receiver_has_currency_history,0.005363434,0.0023742765
+False Negative,payment_format_ACH,2.1406448,1.9024838
+False Negative,payment_format_Bitcoin,0.003101407,-0.0016724278
+False Negative,payment_format_Cash,0.052291106,0.010970198
+False Negative,payment_format_Cheque,0.14477143,0.05981478
+False Negative,payment_format_Credit Card,0.13003834,0.071225755
+False Negative,payment_format_Reinvestment,0.045391697,0.045391697
+False Negative,payment_format_Wire,0.0015179232,0.0015179232
+False Negative,payment_currency_Australian Dollar,0.004567118,-0.0024381857
+False Negative,payment_currency_Bitcoin,0.009743674,-0.0028990426
+False Negative,payment_currency_Brazil Real,0.005627608,-0.005275967
+False Negative,payment_currency_Canadian Dollar,0.01460339,-0.009627973
+False Negative,payment_currency_Euro,0.06487454,-0.046400145
+False Negative,payment_currency_Mexican Peso,0.020667274,-0.019529533
+False Negative,payment_currency_Ruble,0.0111901285,-0.0077018794
+False Negative,payment_currency_Rupee,0.02115026,-0.015174782
+False Negative,payment_currency_Saudi Riyal,0.2773181,0.21352713
+False Negative,payment_currency_Shekel,0.016179705,-0.006907293
+False Negative,payment_currency_Swiss Franc,0.011000025,-0.0043530585
+False Negative,payment_currency_UK Pound,0.0205647,0.0074610384
+False Negative,payment_currency_US Dollar,0.07596118,-0.056091018
+False Negative,payment_currency_Yen,0.0063362382,-0.0022567385
+False Negative,payment_currency_Yuan,0.024954846,-0.004648596
+False Negative,receiving_currency_Australian Dollar,0.0063340063,0.004733748
+False Negative,receiving_currency_Bitcoin,0.0019234098,-0.0012351979
+False Negative,receiving_currency_Brazil Real,0.002121796,0.0005041827
+False Negative,receiving_currency_Canadian Dollar,0.010720724,-0.0056034857
+False Negative,receiving_currency_Euro,0.072215855,-0.04410281
+False Negative,receiving_currency_Mexican Peso,0.017786141,-0.0053677876
+False Negative,receiving_currency_Ruble,0.013942242,-0.0036436096
+False Negative,receiving_currency_Rupee,0.020548325,-0.016187916
+False Negative,receiving_currency_Saudi Riyal,0.121142246,0.09343505
+False Negative,receiving_currency_Shekel,0.04419872,-0.015503352
+False Negative,receiving_currency_Swiss Franc,0.019889656,-0.0014271094
+False Negative,receiving_currency_UK Pound,0.011042502,-0.003996151
+False Negative,receiving_currency_US Dollar,0.057295546,-0.03978882
+False Negative,receiving_currency_Yen,0.0054151868,0.0034482873
+False Negative,receiving_currency_Yuan,0.01928508,-0.0052983016
+True Negative,log_amount_paid,0.86714154,-0.8226924
+True Negative,log_amount_received,0.58546764,-0.54284996
+True Negative,transaction_hour,0.5116203,-0.49990815
+True Negative,day_of_week,0.5289153,-0.3253386
+True Negative,same_bank,0.014878102,-0.00083324546
+True Negative,same_account,0.04443916,0.027647208
+True Negative,cross_currency,0.016038224,-0.005794487
+True Negative,sender_count_1h,0.83481735,-0.8070191
+True Negative,sender_count_24h,0.6647883,-0.65875375
+True Negative,sender_historical_count,0.81531596,-0.69616735
+True Negative,sender_log_avg_amount,1.311803,-1.2818903
+True Negative,sender_log_recency,0.7511152,-0.41372254
+True Negative,receiver_count_1h,0.12230167,-0.019568782
+True Negative,receiver_count_24h,0.28303885,-0.26015258
+True Negative,receiver_historical_count,0.4981609,0.17337467
+True Negative,receiver_log_avg_amount,0.73878586,-0.7294183
+True Negative,receiver_log_recency,0.79387003,-0.77357125
+True Negative,previous_counterparty_count,2.511228,-2.313197
+True Negative,sender_has_history,0.016809162,0.016809162
+True Negative,receiver_has_history,0.00018405606,0.00012311489
+True Negative,sender_has_currency_history,0.058660537,-0.058430422
+True Negative,receiver_has_currency_history,0.0029716052,0.0022941635
+True Negative,payment_format_ACH,1.3400726,-0.7632598
+True Negative,payment_format_Bitcoin,0.0050196187,-0.0041404166
+True Negative,payment_format_Cash,0.089112446,-0.060157117
+True Negative,payment_format_Cheque,0.29082435,-0.21970366
+True Negative,payment_format_Credit Card,0.37752256,-0.30948833
+True Negative,payment_format_Reinvestment,0.033294726,0.033294726
+True Negative,payment_format_Wire,0.018159634,-0.016666222
+True Negative,payment_currency_Australian Dollar,0.023885708,-0.023821812
+True Negative,payment_currency_Bitcoin,0.0114731565,-0.008668686
+True Negative,payment_currency_Brazil Real,0.007745446,-0.007639134
+True Negative,payment_currency_Canadian Dollar,0.014184543,-0.009957993
+True Negative,payment_currency_Euro,0.07151869,-0.05101348
+True Negative,payment_currency_Mexican Peso,0.008348656,-0.007827409
+True Negative,payment_currency_Ruble,0.013299393,-0.01084096
+True Negative,payment_currency_Rupee,0.034420766,-0.032029398
+True Negative,payment_currency_Saudi Riyal,0.07689864,-0.017140599
+True Negative,payment_currency_Shekel,0.022947423,-0.017326728
+True Negative,payment_currency_Swiss Franc,0.0058800555,-0.0012543196
+True Negative,payment_currency_UK Pound,0.036606275,-0.020454392
+True Negative,payment_currency_US Dollar,0.063516855,-0.04504284
+True Negative,payment_currency_Yen,0.018948356,-0.018719096
+True Negative,payment_currency_Yuan,0.020937912,-0.005754241
+True Negative,receiving_currency_Australian Dollar,0.017048888,-0.011130453
+True Negative,receiving_currency_Bitcoin,0.003673559,-0.003673559
+True Negative,receiving_currency_Brazil Real,0.0033606258,-0.002177577
+True Negative,receiving_currency_Canadian Dollar,0.014101859,-0.008143154
+True Negative,receiving_currency_Euro,0.051728133,-0.038200878
+True Negative,receiving_currency_Mexican Peso,0.007642387,0.00012922389
+True Negative,receiving_currency_Ruble,0.024001308,-0.017873477
+True Negative,receiving_currency_Rupee,0.032548137,-0.030992059
+True Negative,receiving_currency_Saudi Riyal,0.03625745,-0.011354017
+True Negative,receiving_currency_Shekel,0.052019704,-0.02791785
+True Negative,receiving_currency_Swiss Franc,0.018494563,-0.0016627514
+True Negative,receiving_currency_UK Pound,0.018354107,-0.014349452
+True Negative,receiving_currency_US Dollar,0.05723629,-0.04866098
+True Negative,receiving_currency_Yen,0.028163094,-0.020487854
+True Negative,receiving_currency_Yuan,0.01909259,-0.005587148

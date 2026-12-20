@@ -1,0 +1,1712 @@
+rank,feature_1,feature_2,mean_absolute_pair_interaction
+1,previous_counterparty_count,payment_format_ACH,0.6912958
+2,sender_historical_count,previous_counterparty_count,0.64323497
+3,sender_count_1h,payment_format_ACH,0.44245875
+4,sender_count_24h,previous_counterparty_count,0.3428098
+5,receiver_historical_count,receiver_log_avg_amount,0.34154537
+6,log_amount_paid,log_amount_received,0.3199171
+7,receiver_historical_count,receiver_log_recency,0.3197068
+8,sender_log_recency,payment_format_ACH,0.31370482
+9,sender_count_1h,receiver_historical_count,0.30173934
+10,transaction_hour,previous_counterparty_count,0.29743886
+11,receiver_historical_count,previous_counterparty_count,0.2905743
+12,log_amount_received,payment_format_ACH,0.27091894
+13,previous_counterparty_count,payment_format_Credit Card,0.26752022
+14,sender_log_avg_amount,receiver_historical_count,0.24735935
+15,log_amount_paid,receiver_historical_count,0.24569313
+16,log_amount_received,receiver_historical_count,0.2392424
+17,receiver_log_recency,previous_counterparty_count,0.22664002
+18,transaction_hour,receiver_historical_count,0.22448061
+19,sender_count_1h,sender_log_avg_amount,0.22071438
+20,sender_count_24h,sender_historical_count,0.21941057
+21,sender_log_recency,previous_counterparty_count,0.21538714
+22,log_amount_paid,receiver_log_avg_amount,0.21351084
+23,sender_log_avg_amount,receiver_log_avg_amount,0.21341063
+24,receiver_log_avg_amount,receiver_log_recency,0.21243277
+25,sender_count_24h,payment_format_ACH,0.20336798
+26,sender_log_avg_amount,sender_log_recency,0.20040435
+27,day_of_week,previous_counterparty_count,0.19551016
+28,sender_log_avg_amount,payment_format_ACH,0.19318919
+29,receiver_log_avg_amount,previous_counterparty_count,0.19192927
+30,sender_log_recency,receiver_historical_count,0.19131032
+31,receiver_count_24h,receiver_historical_count,0.1912538
+32,log_amount_paid,receiver_log_recency,0.18420878
+33,log_amount_received,sender_log_avg_amount,0.1811744
+34,day_of_week,receiver_historical_count,0.18058175
+35,sender_log_avg_amount,previous_counterparty_count,0.17295632
+36,sender_historical_count,receiver_historical_count,0.16956887
+37,transaction_hour,receiver_log_recency,0.16782358
+38,log_amount_paid,sender_log_avg_amount,0.16387409
+39,receiver_log_recency,payment_format_ACH,0.16117771
+40,sender_count_1h,previous_counterparty_count,0.1604876
+41,log_amount_paid,day_of_week,0.15908045
+42,sender_historical_count,payment_format_ACH,0.15907106
+43,sender_log_recency,receiver_log_recency,0.15742992
+44,previous_counterparty_count,payment_format_Cheque,0.15610251
+45,sender_historical_count,sender_log_avg_amount,0.15586981
+46,log_amount_received,previous_counterparty_count,0.15288402
+47,log_amount_paid,previous_counterparty_count,0.15064055
+48,log_amount_received,receiver_log_recency,0.1482074
+49,log_amount_received,receiver_log_avg_amount,0.14814661
+50,transaction_hour,receiver_log_avg_amount,0.14649056
+51,sender_count_1h,sender_historical_count,0.14490864
+52,day_of_week,receiver_log_recency,0.14321011
+53,sender_count_1h,sender_count_24h,0.14222239
+54,day_of_week,receiver_log_avg_amount,0.14157526
+55,transaction_hour,sender_log_avg_amount,0.13877505
+56,sender_count_24h,sender_log_recency,0.13836567
+57,sender_historical_count,receiver_count_24h,0.13378285
+58,sender_log_avg_amount,receiver_log_recency,0.13335669
+59,log_amount_paid,transaction_hour,0.1316162
+60,log_amount_paid,sender_count_1h,0.12949106
+61,log_amount_received,sender_log_recency,0.12773536
+62,sender_historical_count,receiver_log_recency,0.12690505
+63,log_amount_paid,sender_historical_count,0.12652713
+64,log_amount_paid,sender_count_24h,0.12600063
+65,sender_count_24h,receiver_historical_count,0.124089286
+66,log_amount_paid,payment_format_ACH,0.12362657
+67,sender_historical_count,sender_log_recency,0.12236654
+68,sender_historical_count,receiver_log_avg_amount,0.1184943
+69,sender_count_1h,sender_log_recency,0.11810077
+70,log_amount_received,day_of_week,0.116694115
+71,sender_count_24h,receiver_log_recency,0.11523465
+72,day_of_week,sender_log_avg_amount,0.11475682
+73,sender_log_recency,receiver_log_avg_amount,0.11113668
+74,log_amount_received,transaction_hour,0.109957665
+75,sender_count_24h,sender_log_avg_amount,0.108230926
+76,receiver_historical_count,payment_format_Cheque,0.108071186
+77,transaction_hour,sender_log_recency,0.1062351
+78,log_amount_paid,sender_log_recency,0.10133538
+79,sender_log_avg_amount,receiver_count_24h,0.09948596
+80,sender_count_24h,receiver_log_avg_amount,0.09616258
+81,log_amount_paid,receiver_count_24h,0.09544985
+82,sender_count_1h,receiver_count_24h,0.09479605
+83,transaction_hour,sender_historical_count,0.09215225
+84,sender_historical_count,payment_format_Cheque,0.09131305
+85,receiver_count_24h,receiver_log_avg_amount,0.0884877
+86,sender_has_currency_history,payment_format_ACH,0.08809545
+87,log_amount_received,sender_historical_count,0.08774659
+88,transaction_hour,sender_count_1h,0.086987905
+89,day_of_week,sender_historical_count,0.08675131
+90,receiver_log_avg_amount,payment_format_ACH,0.08617848
+91,day_of_week,payment_format_ACH,0.08529996
+92,receiver_count_1h,receiver_historical_count,0.082881555
+93,receiver_historical_count,payment_format_ACH,0.08202322
+94,log_amount_received,sender_count_24h,0.081600666
+95,sender_count_1h,receiver_log_recency,0.081039116
+96,log_amount_received,receiver_count_24h,0.0804939
+97,log_amount_received,sender_count_1h,0.08034699
+98,receiver_count_24h,previous_counterparty_count,0.079007134
+99,day_of_week,receiver_count_24h,0.07781181
+100,day_of_week,sender_log_recency,0.07602275
+101,receiver_count_24h,receiver_log_recency,0.0756831
+102,sender_historical_count,payment_format_Credit Card,0.07420258
+103,transaction_hour,day_of_week,0.07405517
+104,transaction_hour,receiver_count_24h,0.07240764
+105,sender_count_1h,receiver_log_avg_amount,0.072349906
+106,day_of_week,sender_count_1h,0.07193129
+107,sender_historical_count,payment_currency_Euro,0.0703999
+108,sender_count_1h,receiver_count_1h,0.06974829
+109,sender_log_avg_amount,receiver_count_1h,0.069110565
+110,previous_counterparty_count,payment_format_Cash,0.06738184
+111,receiver_count_1h,previous_counterparty_count,0.06497971
+112,transaction_hour,sender_count_24h,0.063381255
+113,sender_log_avg_amount,payment_format_Cheque,0.062305924
+114,day_of_week,sender_count_24h,0.06046562
+115,receiver_count_1h,receiver_log_avg_amount,0.05871162
+116,log_amount_received,payment_format_Cheque,0.058696616
+117,day_of_week,receiver_count_1h,0.05727056
+118,same_account,previous_counterparty_count,0.056617204
+119,day_of_week,payment_format_Cheque,0.05657464
+120,receiver_log_recency,payment_format_Cheque,0.056242418
+121,sender_log_recency,payment_currency_US Dollar,0.05561853
+122,sender_log_recency,receiver_count_24h,0.053389918
+123,sender_count_24h,receiver_count_24h,0.053341527
+124,sender_historical_count,receiver_count_1h,0.05305278
+125,log_amount_paid,receiver_count_1h,0.052431595
+126,sender_count_24h,payment_format_Cheque,0.050037894
+127,previous_counterparty_count,payment_currency_Euro,0.048124954
+128,receiver_historical_count,payment_format_Credit Card,0.04810985
+129,sender_count_24h,receiver_count_1h,0.046468616
+130,receiver_log_avg_amount,payment_format_Cheque,0.04622536
+131,day_of_week,payment_format_Credit Card,0.045312837
+132,receiver_historical_count,payment_currency_Euro,0.044278618
+133,sender_log_avg_amount,payment_format_Credit Card,0.04425507
+134,previous_counterparty_count,receiving_currency_Euro,0.043402717
+135,payment_format_ACH,payment_currency_Euro,0.0426462
+136,log_amount_paid,payment_format_Cheque,0.042502146
+137,log_amount_received,payment_format_Credit Card,0.041200895
+138,transaction_hour,payment_currency_US Dollar,0.04014298
+139,transaction_hour,payment_format_ACH,0.040040083
+140,log_amount_received,receiving_currency_US Dollar,0.039454
+141,previous_counterparty_count,payment_currency_Saudi Riyal,0.039123796
+142,receiver_log_recency,payment_format_Credit Card,0.038392726
+143,receiver_count_24h,payment_format_ACH,0.038003985
+144,receiver_historical_count,receiving_currency_Euro,0.03719796
+145,sender_count_1h,payment_format_Cheque,0.036744714
+146,previous_counterparty_count,payment_format_Reinvestment,0.036232706
+147,transaction_hour,receiver_count_1h,0.036051787
+148,transaction_hour,payment_format_Cheque,0.035394255
+149,sender_log_avg_amount,receiving_currency_Euro,0.035319507
+150,receiver_historical_count,receiving_currency_US Dollar,0.033176553
+151,sender_log_avg_amount,receiving_currency_US Dollar,0.03297387
+152,log_amount_received,receiver_count_1h,0.03256944
+153,log_amount_paid,payment_currency_US Dollar,0.032505713
+154,receiver_log_avg_amount,payment_currency_US Dollar,0.032381788
+155,log_amount_paid,payment_currency_Euro,0.03230802
+156,receiver_count_1h,payment_format_ACH,0.032182623
+157,receiver_count_1h,receiver_log_recency,0.031899683
+158,log_amount_paid,payment_format_Credit Card,0.03142608
+159,sender_log_avg_amount,payment_currency_US Dollar,0.031156538
+160,sender_log_avg_amount,payment_currency_Euro,0.031019473
+161,sender_count_24h,payment_format_Credit Card,0.030912735
+162,receiver_historical_count,payment_format_Cash,0.030423902
+163,receiver_count_1h,receiver_count_24h,0.030277066
+164,receiver_log_avg_amount,payment_currency_Saudi Riyal,0.029792681
+165,previous_counterparty_count,receiving_currency_US Dollar,0.029583277
+166,sender_count_1h,receiving_currency_Euro,0.029504573
+167,sender_count_1h,payment_currency_Euro,0.029400434
+168,receiver_log_recency,receiving_currency_Euro,0.02937178
+169,log_amount_received,receiving_currency_Euro,0.029188247
+170,log_amount_paid,receiving_currency_Euro,0.028988738
+171,sender_historical_count,sender_has_currency_history,0.028913623
+172,transaction_hour,payment_currency_Euro,0.028232072
+173,sender_log_recency,receiver_count_1h,0.02817712
+174,sender_log_recency,payment_format_Cheque,0.028119178
+175,transaction_hour,receiving_currency_US Dollar,0.027103627
+176,transaction_hour,payment_format_Credit Card,0.02699873
+177,payment_format_ACH,payment_currency_Saudi Riyal,0.02647399
+178,log_amount_paid,receiving_currency_US Dollar,0.026472405
+179,sender_count_1h,payment_format_Cash,0.026368445
+180,receiver_log_avg_amount,receiving_currency_Euro,0.026065752
+181,log_amount_received,payment_currency_Euro,0.025628235
+182,receiver_log_recency,payment_currency_Euro,0.023767512
+183,sender_count_1h,payment_format_Credit Card,0.023607783
+184,receiver_log_avg_amount,payment_currency_Euro,0.02351028
+185,receiver_historical_count,payment_currency_US Dollar,0.023345664
+186,transaction_hour,payment_format_Cash,0.02325173
+187,sender_historical_count,receiving_currency_US Dollar,0.022546614
+188,receiver_log_recency,payment_format_Cash,0.022458639
+189,log_amount_received,payment_currency_US Dollar,0.02207125
+190,previous_counterparty_count,payment_currency_UK Pound,0.021698464
+191,log_amount_received,payment_format_Cash,0.021644011
+192,receiver_count_1h,payment_format_Cheque,0.0216243
+193,day_of_week,payment_currency_US Dollar,0.021088429
+194,receiver_log_avg_amount,receiving_currency_US Dollar,0.021083808
+195,sender_log_recency,sender_has_currency_history,0.02097727
+196,receiver_log_avg_amount,payment_format_Credit Card,0.020912714
+197,previous_counterparty_count,payment_currency_US Dollar,0.020776665
+198,receiver_log_recency,payment_currency_US Dollar,0.02073295
+199,sender_historical_count,payment_currency_Yen,0.020661585
+200,day_of_week,receiving_currency_Euro,0.020604677
+201,receiver_log_avg_amount,payment_format_Cash,0.020083876
+202,sender_count_24h,receiving_currency_Euro,0.019214155
+203,sender_log_recency,payment_format_Credit Card,0.01919475
+204,sender_log_recency,payment_currency_Euro,0.019063998
+205,receiver_log_recency,receiving_currency_US Dollar,0.018378679
+206,transaction_hour,receiving_currency_Euro,0.01795561
+207,sender_log_recency,payment_currency_Saudi Riyal,0.017757447
+208,log_amount_received,sender_has_currency_history,0.017144721
+209,sender_log_recency,payment_format_Cash,0.01707168
+210,log_amount_paid,receiving_currency_Yen,0.016972119
+211,log_amount_paid,payment_currency_Australian Dollar,0.016635066
+212,sender_has_history,payment_format_ACH,0.016572617
+213,sender_historical_count,payment_currency_US Dollar,0.016368926
+214,sender_log_recency,receiving_currency_US Dollar,0.016239254
+215,receiver_log_avg_amount,payment_currency_Bitcoin,0.016162734
+216,log_amount_paid,sender_has_currency_history,0.015987325
+217,day_of_week,payment_currency_Euro,0.01594066
+218,sender_log_recency,receiving_currency_Euro,0.01589405
+219,sender_count_24h,payment_currency_Euro,0.015704889
+220,receiver_log_recency,payment_currency_Canadian Dollar,0.015642205
+221,receiver_historical_count,payment_currency_Canadian Dollar,0.015405997
+222,cross_currency,payment_format_ACH,0.015399946
+223,sender_historical_count,receiving_currency_Euro,0.015367721
+224,sender_historical_count,receiving_currency_Saudi Riyal,0.015327942
+225,previous_counterparty_count,receiving_currency_Saudi Riyal,0.015157954
+226,sender_log_avg_amount,sender_has_history,0.014979911
+227,receiver_log_avg_amount,sender_has_currency_history,0.014612364
+228,day_of_week,receiving_currency_US Dollar,0.014254814
+229,log_amount_received,payment_currency_Saudi Riyal,0.014183518
+230,sender_count_24h,payment_currency_Yuan,0.014133172
+231,payment_format_Cheque,payment_format_Credit Card,0.013969791
+232,day_of_week,payment_format_Cash,0.013809388
+233,sender_count_1h,payment_currency_Yen,0.01354445
+234,log_amount_paid,payment_currency_UK Pound,0.013496996
+235,day_of_week,payment_currency_Yuan,0.0134061985
+236,log_amount_paid,payment_format_Cash,0.013403285
+237,sender_log_avg_amount,payment_currency_Saudi Riyal,0.013395643
+238,payment_format_ACH,receiving_currency_Euro,0.013201421
+239,receiver_count_24h,payment_currency_Euro,0.013182917
+240,payment_format_ACH,receiving_currency_US Dollar,0.013182792
+241,receiver_log_recency,sender_has_currency_history,0.013161391
+242,receiver_historical_count,receiving_currency_Australian Dollar,0.013063464
+243,sender_historical_count,payment_currency_Saudi Riyal,0.013008215
+244,sender_log_avg_amount,receiving_currency_Shekel,0.012841782
+245,transaction_hour,receiving_currency_Swiss Franc,0.012699889
+246,payment_format_Cheque,payment_currency_Euro,0.012525866
+247,log_amount_received,payment_currency_Yen,0.012522327
+248,receiver_log_avg_amount,receiving_currency_Saudi Riyal,0.012504505
+249,receiver_log_avg_amount,payment_currency_UK Pound,0.012458872
+250,sender_count_1h,payment_currency_US Dollar,0.01227642
+251,receiver_count_24h,payment_currency_US Dollar,0.012172593
+252,sender_historical_count,payment_currency_Yuan,0.01214979
+253,receiver_count_24h,receiving_currency_US Dollar,0.0120996125
+254,receiver_historical_count,receiving_currency_Swiss Franc,0.012036733
+255,receiver_log_recency,payment_currency_Saudi Riyal,0.011671983
+256,log_amount_paid,payment_currency_Saudi Riyal,0.011615384
+257,receiver_historical_count,receiving_currency_Yuan,0.01155964
+258,payment_format_Credit Card,receiving_currency_US Dollar,0.011460981
+259,sender_log_avg_amount,receiving_currency_Yuan,0.011396326
+260,receiver_historical_count,payment_currency_Saudi Riyal,0.0112169795
+261,receiver_count_24h,payment_format_Cheque,0.011017087
+262,receiver_log_recency,payment_currency_Yuan,0.01099829
+263,receiver_count_24h,payment_format_Credit Card,0.010891071
+264,transaction_hour,receiving_currency_Canadian Dollar,0.010859323
+265,transaction_hour,payment_currency_Canadian Dollar,0.010729649
+266,receiver_count_24h,receiving_currency_Euro,0.010695236
+267,sender_count_1h,payment_currency_Yuan,0.010691521
+268,log_amount_received,payment_currency_Australian Dollar,0.010656348
+269,sender_count_24h,payment_currency_Saudi Riyal,0.01041176
+270,previous_counterparty_count,receiving_currency_Yuan,0.010335783
+271,payment_format_ACH,payment_format_Cheque,0.010279365
+272,previous_counterparty_count,receiving_currency_UK Pound,0.010263914
+273,receiver_log_recency,receiving_currency_Canadian Dollar,0.010214315
+274,sender_log_avg_amount,payment_format_Cash,0.010101173
+275,receiver_historical_count,receiving_currency_Canadian Dollar,0.010050739
+276,payment_format_Cheque,receiving_currency_Australian Dollar,0.010010131
+277,day_of_week,sender_has_currency_history,0.009672698
+278,sender_log_recency,receiving_currency_Saudi Riyal,0.0095366975
+279,transaction_hour,sender_has_currency_history,0.009492103
+280,sender_log_avg_amount,payment_currency_Canadian Dollar,0.009489269
+281,sender_count_24h,payment_currency_US Dollar,0.00940496
+282,same_bank,receiver_historical_count,0.009399322
+283,receiver_historical_count,payment_currency_Australian Dollar,0.009368442
+284,receiver_count_24h,payment_currency_Yen,0.009244827
+285,sender_count_1h,payment_format_Bitcoin,0.0092082955
+286,transaction_hour,payment_currency_Swiss Franc,0.009207691
+287,receiver_log_recency,payment_currency_UK Pound,0.009179097
+288,receiver_count_24h,payment_currency_Australian Dollar,0.009050095
+289,log_amount_paid,payment_currency_Yen,0.008997354
+290,log_amount_paid,sender_has_history,0.008972578
+291,payment_format_Cheque,receiving_currency_US Dollar,0.008965391
+292,day_of_week,payment_currency_Canadian Dollar,0.008949872
+293,receiver_count_1h,payment_format_Cash,0.008938488
+294,same_bank,sender_historical_count,0.008922535
+295,payment_format_ACH,payment_currency_Bitcoin,0.008901275
+296,sender_count_24h,payment_currency_Shekel,0.008892468
+297,previous_counterparty_count,payment_currency_Yuan,0.008829493
+298,receiver_count_1h,payment_format_Credit Card,0.008806155
+299,payment_format_ACH,payment_currency_US Dollar,0.008778005
+300,receiver_historical_count,receiving_currency_Yen,0.00872286
+301,day_of_week,receiving_currency_Canadian Dollar,0.008704442
+302,sender_log_recency,payment_format_Reinvestment,0.008606689
+303,same_account,payment_format_Credit Card,0.008588224
+304,receiver_historical_count,receiving_currency_Saudi Riyal,0.008555009
+305,sender_count_1h,receiving_currency_US Dollar,0.008535052
+306,payment_format_Cheque,payment_currency_Saudi Riyal,0.008490993
+307,sender_log_avg_amount,sender_has_currency_history,0.00845737
+308,receiver_log_recency,payment_currency_Australian Dollar,0.008448197
+309,receiver_count_1h,receiving_currency_Euro,0.008401575
+310,receiver_log_avg_amount,payment_currency_Rupee,0.008399475
+311,receiver_count_24h,sender_has_currency_history,0.008399419
+312,log_amount_received,payment_currency_Rupee,0.008398214
+313,sender_count_24h,receiving_currency_US Dollar,0.008294305
+314,sender_log_recency,receiving_currency_Yuan,0.008243688
+315,payment_format_Credit Card,payment_currency_Saudi Riyal,0.00823744
+316,log_amount_paid,receiving_currency_Shekel,0.008237132
+317,receiver_log_recency,payment_currency_Swiss Franc,0.008235947
+318,sender_has_history,sender_has_currency_history,0.00807088
+319,receiver_historical_count,payment_currency_Ruble,0.007999878
+320,receiver_count_1h,receiving_currency_US Dollar,0.007932004
+321,previous_counterparty_count,payment_currency_Shekel,0.00791425
+322,same_bank,previous_counterparty_count,0.007905472
+323,sender_log_avg_amount,receiving_currency_Swiss Franc,0.007885892
+324,sender_count_1h,payment_currency_Shekel,0.0077857114
+325,receiver_log_avg_amount,receiving_currency_Shekel,0.007729756
+326,sender_log_avg_amount,receiving_currency_Saudi Riyal,0.007697572
+327,log_amount_received,payment_currency_UK Pound,0.007684753
+328,log_amount_paid,payment_currency_Swiss Franc,0.007581973
+329,log_amount_received,receiving_currency_Australian Dollar,0.007530658
+330,log_amount_paid,receiving_currency_Rupee,0.007492715
+331,receiver_log_recency,receiving_currency_Shekel,0.0074774222
+332,log_amount_paid,payment_currency_Rupee,0.0074492074
+333,sender_count_24h,receiving_currency_Saudi Riyal,0.007403248
+334,sender_log_recency,payment_currency_Canadian Dollar,0.007339982
+335,transaction_hour,payment_currency_Saudi Riyal,0.0072817486
+336,receiver_log_avg_amount,receiving_currency_UK Pound,0.0072285407
+337,receiver_log_avg_amount,payment_currency_Yuan,0.0072156237
+338,receiver_log_recency,payment_currency_Yen,0.0071998863
+339,previous_counterparty_count,receiving_currency_Mexican Peso,0.0071252044
+340,receiver_count_24h,payment_format_Cash,0.0071080183
+341,log_amount_paid,receiving_currency_Swiss Franc,0.007092693
+342,sender_log_avg_amount,receiving_currency_Yen,0.007061566
+343,receiver_log_recency,payment_currency_Brazil Real,0.0070158704
+344,day_of_week,payment_currency_Saudi Riyal,0.006966614
+345,payment_format_Credit Card,payment_format_Reinvestment,0.006888868
+346,receiver_historical_count,sender_has_currency_history,0.0068792957
+347,log_amount_received,payment_currency_Swiss Franc,0.0068723257
+348,same_bank,sender_count_24h,0.006793035
+349,sender_count_1h,receiving_currency_Australian Dollar,0.006787954
+350,same_bank,sender_log_avg_amount,0.0067822393
+351,same_bank,receiver_log_avg_amount,0.006780942
+352,log_amount_paid,receiving_currency_Saudi Riyal,0.006727411
+353,sender_historical_count,payment_currency_Ruble,0.0066920007
+354,receiver_log_avg_amount,payment_currency_Canadian Dollar,0.0066730785
+355,previous_counterparty_count,payment_currency_Canadian Dollar,0.006650905
+356,receiver_log_avg_amount,receiving_currency_Swiss Franc,0.0066439663
+357,payment_format_ACH,receiving_currency_Saudi Riyal,0.00664047
+358,receiver_log_recency,receiving_currency_Yuan,0.0066028964
+359,transaction_hour,payment_currency_Australian Dollar,0.0065887915
+360,receiver_historical_count,payment_currency_Swiss Franc,0.0065823267
+361,transaction_hour,payment_currency_UK Pound,0.006548399
+362,previous_counterparty_count,receiving_currency_Ruble,0.006511773
+363,receiver_count_1h,payment_currency_Euro,0.0064462717
+364,log_amount_received,receiving_currency_Yuan,0.006443341
+365,same_bank,receiver_log_recency,0.0064185243
+366,same_account,receiver_log_avg_amount,0.00636372
+367,log_amount_paid,receiving_currency_Yuan,0.0063089374
+368,sender_historical_count,payment_format_Cash,0.0063062664
+369,receiving_currency_Euro,receiving_currency_US Dollar,0.0062963427
+370,sender_count_24h,payment_currency_Ruble,0.0062652314
+371,sender_historical_count,receiving_currency_Yuan,0.0062250965
+372,log_amount_received,payment_currency_Yuan,0.0062225433
+373,log_amount_received,receiving_currency_Swiss Franc,0.0062002456
+374,sender_log_avg_amount,receiving_currency_Ruble,0.0061794375
+375,log_amount_paid,receiving_currency_Ruble,0.006136304
+376,previous_counterparty_count,payment_format_Wire,0.006125591
+377,receiver_historical_count,receiving_currency_Shekel,0.006123586
+378,sender_log_recency,receiving_currency_Swiss Franc,0.0061115436
+379,previous_counterparty_count,payment_currency_Yen,0.0060542016
+380,previous_counterparty_count,payment_currency_Mexican Peso,0.0060535385
+381,receiver_log_avg_amount,receiving_currency_Yen,0.006040034
+382,receiver_count_24h,payment_currency_Canadian Dollar,0.006029868
+383,day_of_week,receiving_currency_UK Pound,0.0060122157
+384,day_of_week,payment_currency_Australian Dollar,0.005998543
+385,same_account,payment_format_Cheque,0.0059185284
+386,sender_count_1h,receiving_currency_Shekel,0.0059012324
+387,sender_log_avg_amount,receiving_currency_UK Pound,0.005893456
+388,receiver_historical_count,payment_currency_Shekel,0.005866373
+389,sender_log_recency,payment_currency_Yuan,0.0058335518
+390,transaction_hour,receiving_currency_UK Pound,0.0058162548
+391,log_amount_paid,payment_currency_Bitcoin,0.0057404535
+392,sender_count_1h,payment_currency_Saudi Riyal,0.005734254
+393,sender_historical_count,payment_currency_Mexican Peso,0.005717264
+394,receiver_log_avg_amount,payment_format_Bitcoin,0.005710044
+395,transaction_hour,receiving_currency_Ruble,0.0056997095
+396,sender_count_24h,payment_currency_Australian Dollar,0.0056987144
+397,receiver_log_avg_amount,payment_currency_Australian Dollar,0.005696976
+398,sender_log_recency,receiving_currency_Australian Dollar,0.00561874
+399,receiver_historical_count,payment_currency_Rupee,0.0055640666
+400,payment_format_ACH,receiving_currency_Yen,0.0055373814
+401,transaction_hour,payment_currency_Yuan,0.005515954
+402,sender_count_1h,payment_currency_Brazil Real,0.0054436736
+403,sender_count_24h,payment_currency_Yen,0.0054061906
+404,receiver_count_24h,receiving_currency_Australian Dollar,0.005347855
+405,receiver_log_recency,receiving_currency_Ruble,0.0053212103
+406,sender_historical_count,payment_currency_Swiss Franc,0.00531977
+407,log_amount_received,receiving_currency_Ruble,0.0053147594
+408,sender_count_24h,payment_format_Cash,0.005294087
+409,sender_count_24h,sender_has_currency_history,0.005271267
+410,receiver_count_24h,receiving_currency_Swiss Franc,0.0052385773
+411,sender_count_1h,payment_currency_Swiss Franc,0.00519695
+412,same_bank,sender_log_recency,0.0051672626
+413,transaction_hour,receiving_currency_Shekel,0.0051284903
+414,log_amount_received,payment_format_Reinvestment,0.0051122396
+415,sender_count_1h,receiving_currency_Yuan,0.005103054
+416,sender_log_avg_amount,payment_format_Reinvestment,0.005055866
+417,log_amount_received,cross_currency,0.0050485074
+418,log_amount_paid,same_bank,0.00499041
+419,sender_log_recency,payment_currency_Shekel,0.0049444386
+420,sender_count_1h,payment_currency_Mexican Peso,0.0049302434
+421,log_amount_received,payment_currency_Ruble,0.0049284482
+422,receiver_log_avg_amount,receiving_currency_Canadian Dollar,0.0049191797
+423,previous_counterparty_count,receiving_currency_Canadian Dollar,0.004917488
+424,payment_format_Cheque,payment_currency_Swiss Franc,0.0049096276
+425,sender_log_avg_amount,payment_currency_UK Pound,0.004874415
+426,log_amount_received,sender_has_history,0.0048563536
+427,receiver_log_avg_amount,payment_currency_Swiss Franc,0.0048090317
+428,receiver_count_1h,payment_currency_Saudi Riyal,0.004797285
+429,sender_log_recency,payment_currency_Bitcoin,0.0047611315
+430,sender_log_recency,receiving_currency_UK Pound,0.004759513
+431,receiver_log_recency,receiving_currency_Australian Dollar,0.0047530388
+432,payment_format_Cash,payment_format_Cheque,0.0047399066
+433,previous_counterparty_count,receiving_currency_Shekel,0.0046983333
+434,sender_count_1h,payment_format_Reinvestment,0.004682262
+435,same_account,sender_log_avg_amount,0.004675655
+436,receiver_count_1h,payment_currency_US Dollar,0.004665884
+437,log_amount_paid,payment_currency_Yuan,0.0046508955
+438,day_of_week,receiving_currency_Ruble,0.004615636
+439,receiver_count_1h,sender_has_currency_history,0.004604916
+440,payment_format_ACH,payment_currency_Yen,0.004602155
+441,log_amount_received,receiving_currency_Mexican Peso,0.004588263
+442,previous_counterparty_count,payment_currency_Swiss Franc,0.0045873057
+443,receiver_log_recency,receiving_currency_Saudi Riyal,0.0045473995
+444,transaction_hour,receiving_currency_Yen,0.0045238584
+445,previous_counterparty_count,payment_currency_Ruble,0.004517581
+446,receiver_count_24h,payment_currency_Saudi Riyal,0.004465765
+447,log_amount_received,receiving_currency_Shekel,0.0044447444
+448,receiver_count_24h,receiving_currency_Canadian Dollar,0.0044323904
+449,receiver_log_avg_amount,receiving_currency_Yuan,0.00443174
+450,receiver_log_recency,receiving_currency_Swiss Franc,0.004414888
+451,transaction_hour,sender_has_history,0.00441039
+452,receiver_historical_count,payment_currency_UK Pound,0.004407521
+453,receiver_historical_count,receiving_currency_UK Pound,0.004378246
+454,sender_count_24h,receiving_currency_Shekel,0.004368226
+455,sender_count_24h,payment_currency_Mexican Peso,0.0043441383
+456,receiver_log_recency,receiving_currency_Brazil Real,0.0043355166
+457,receiver_log_avg_amount,receiving_currency_Rupee,0.004324107
+458,receiver_log_recency,payment_currency_Ruble,0.004303278
+459,sender_count_24h,receiving_currency_Brazil Real,0.004274033
+460,receiver_historical_count,payment_currency_Yuan,0.0042648776
+461,payment_currency_Euro,payment_currency_Saudi Riyal,0.0041596005
+462,sender_historical_count,receiving_currency_Shekel,0.004152638
+463,log_amount_received,same_bank,0.0041238656
+464,receiver_count_1h,receiving_currency_Canadian Dollar,0.0040787943
+465,sender_count_1h,payment_currency_Bitcoin,0.0040471964
+466,sender_count_24h,receiving_currency_Yuan,0.004046814
+467,receiver_log_avg_amount,payment_currency_Brazil Real,0.004044975
+468,sender_historical_count,receiving_currency_Australian Dollar,0.0040172385
+469,transaction_hour,receiving_currency_Saudi Riyal,0.004011522
+470,receiver_historical_count,payment_currency_Bitcoin,0.003955272
+471,previous_counterparty_count,sender_has_currency_history,0.003943365
+472,receiver_count_24h,receiving_currency_UK Pound,0.003912807
+473,previous_counterparty_count,payment_currency_Australian Dollar,0.0039085983
+474,log_amount_paid,same_account,0.0038652036
+475,day_of_week,receiving_currency_Mexican Peso,0.0038050914
+476,transaction_hour,receiving_currency_Yuan,0.0037740318
+477,previous_counterparty_count,receiving_currency_Swiss Franc,0.0037549615
+478,same_account,sender_historical_count,0.003738144
+479,sender_historical_count,receiving_currency_Yen,0.0037217585
+480,payment_currency_US Dollar,receiving_currency_Euro,0.0037096136
+481,day_of_week,payment_currency_Swiss Franc,0.0036845424
+482,sender_log_avg_amount,payment_currency_Shekel,0.0036754862
+483,sender_log_avg_amount,payment_currency_Bitcoin,0.0036727986
+484,receiver_count_24h,receiving_currency_Saudi Riyal,0.0036585352
+485,log_amount_received,receiving_currency_Canadian Dollar,0.003652365
+486,log_amount_received,payment_currency_Mexican Peso,0.0036492767
+487,transaction_hour,receiving_currency_Australian Dollar,0.0036434033
+488,sender_count_24h,payment_currency_UK Pound,0.0036120545
+489,sender_historical_count,payment_format_Reinvestment,0.0036056
+490,receiver_log_recency,receiving_currency_Yen,0.0035986232
+491,sender_count_1h,payment_currency_UK Pound,0.0035960758
+492,receiver_historical_count,receiving_currency_Rupee,0.003589823
+493,transaction_hour,payment_currency_Shekel,0.0035877752
+494,sender_log_recency,receiving_currency_Canadian Dollar,0.003584383
+495,log_amount_paid,payment_currency_Brazil Real,0.0035810366
+496,payment_format_Cash,receiving_currency_Swiss Franc,0.0035679482
+497,sender_historical_count,payment_currency_Australian Dollar,0.0035652465
+498,sender_log_avg_amount,payment_currency_Swiss Franc,0.0035559747
+499,sender_log_recency,receiving_currency_Yen,0.003524673
+500,receiver_log_recency,receiving_currency_UK Pound,0.0035191164
+501,log_amount_paid,receiving_currency_Mexican Peso,0.0034647018
+502,day_of_week,receiving_currency_Yen,0.0034562037
+503,sender_has_currency_history,receiving_currency_Euro,0.003449009
+504,sender_log_recency,payment_currency_Rupee,0.0034472356
+505,payment_format_ACH,receiving_currency_Shekel,0.0034443797
+506,same_bank,receiver_count_24h,0.0034422288
+507,sender_historical_count,payment_currency_Canadian Dollar,0.0034414073
+508,day_of_week,same_bank,0.0034153846
+509,log_amount_paid,receiving_currency_UK Pound,0.0034093335
+510,same_account,sender_count_24h,0.003395072
+511,log_amount_received,receiving_currency_Saudi Riyal,0.003389732
+512,payment_format_ACH,payment_currency_Rupee,0.0033744809
+513,log_amount_paid,receiving_currency_Australian Dollar,0.0033610824
+514,sender_count_1h,receiving_currency_Saudi Riyal,0.00335261
+515,previous_counterparty_count,receiving_currency_Yen,0.0033394448
+516,receiver_count_24h,payment_currency_UK Pound,0.0033240851
+517,log_amount_received,payment_currency_Shekel,0.0033214712
+518,day_of_week,receiving_currency_Shekel,0.0032939222
+519,sender_historical_count,payment_currency_Bitcoin,0.0032835635
+520,transaction_hour,receiving_currency_Rupee,0.0032814355
+521,log_amount_paid,payment_format_Bitcoin,0.0032610085
+522,day_of_week,same_account,0.0032461374
+523,sender_log_avg_amount,receiving_currency_Rupee,0.0032287773
+524,sender_log_avg_amount,payment_currency_Australian Dollar,0.0031952532
+525,day_of_week,payment_currency_Rupee,0.0031602592
+526,transaction_hour,payment_currency_Ruble,0.0031468472
+527,log_amount_received,receiving_currency_UK Pound,0.0030991447
+528,cross_currency,sender_log_recency,0.0030884275
+529,day_of_week,payment_currency_Bitcoin,0.0030852621
+530,sender_log_recency,payment_currency_Swiss Franc,0.0030723754
+531,day_of_week,receiving_currency_Bitcoin,0.0030531865
+532,receiver_count_24h,receiving_currency_Yen,0.0030500658
+533,payment_format_ACH,payment_currency_Canadian Dollar,0.0030418409
+534,log_amount_paid,payment_currency_Canadian Dollar,0.0030272794
+535,payment_format_ACH,receiving_currency_Swiss Franc,0.0030183631
+536,payment_format_ACH,payment_format_Bitcoin,0.0029939502
+537,receiver_log_avg_amount,payment_currency_Ruble,0.0029888963
+538,payment_format_ACH,payment_currency_Yuan,0.002971679
+539,sender_log_avg_amount,payment_currency_Yuan,0.0029467586
+540,sender_count_1h,receiving_currency_Yen,0.0029360894
+541,sender_count_24h,payment_currency_Swiss Franc,0.0029274707
+542,receiver_count_24h,payment_currency_Rupee,0.0029271143
+543,sender_count_24h,receiving_currency_Swiss Franc,0.0029226977
+544,transaction_hour,same_bank,0.0029114238
+545,payment_format_Cheque,payment_currency_US Dollar,0.0029064172
+546,same_account,receiver_historical_count,0.0028954342
+547,same_account,sender_count_1h,0.002885978
+548,receiver_log_recency,payment_currency_Bitcoin,0.0028836394
+549,sender_count_1h,sender_has_currency_history,0.0028755555
+550,previous_counterparty_count,receiving_currency_Rupee,0.0028666768
+551,previous_counterparty_count,receiving_currency_Bitcoin,0.002827387
+552,receiver_log_avg_amount,payment_currency_Shekel,0.0028247687
+553,sender_log_recency,receiving_currency_Shekel,0.0028010795
+554,payment_format_Cheque,payment_currency_Shekel,0.0027888052
+555,receiver_log_avg_amount,receiving_currency_Australian Dollar,0.0027695217
+556,payment_format_Cheque,payment_currency_UK Pound,0.002744585
+557,sender_count_1h,payment_currency_Australian Dollar,0.0027390115
+558,day_of_week,payment_currency_UK Pound,0.0027341235
+559,same_bank,payment_format_Cheque,0.0027259528
+560,sender_count_1h,receiving_currency_Bitcoin,0.00271889
+561,payment_format_Credit Card,receiving_currency_Euro,0.002700394
+562,receiver_log_recency,payment_currency_Shekel,0.0026915148
+563,day_of_week,receiving_currency_Yuan,0.0026770693
+564,same_account,sender_log_recency,0.0026702627
+565,receiver_historical_count,receiving_currency_Mexican Peso,0.002668935
+566,log_amount_received,payment_currency_Canadian Dollar,0.0026668743
+567,sender_log_avg_amount,payment_currency_Yen,0.0026570996
+568,day_of_week,receiving_currency_Saudi Riyal,0.002650911
+569,same_bank,payment_currency_Australian Dollar,0.0026430956
+570,sender_log_avg_amount,receiving_currency_Mexican Peso,0.002631872
+571,receiver_historical_count,receiver_has_currency_history,0.0026122483
+572,payment_format_ACH,receiving_currency_Bitcoin,0.002555758
+573,sender_log_avg_amount,receiving_currency_Brazil Real,0.0025504772
+574,payment_currency_Euro,payment_currency_US Dollar,0.0025456515
+575,cross_currency,previous_counterparty_count,0.002533111
+576,receiver_count_1h,receiving_currency_Saudi Riyal,0.002532748
+577,receiver_count_24h,payment_currency_Brazil Real,0.002520022
+578,payment_format_ACH,payment_currency_Brazil Real,0.0025154052
+579,log_amount_paid,receiving_currency_Canadian Dollar,0.0024910376
+580,payment_format_Credit Card,payment_currency_Yuan,0.0024659343
+581,payment_format_Cheque,receiving_currency_Swiss Franc,0.0024404519
+582,day_of_week,payment_format_Bitcoin,0.0024376079
+583,receiver_log_avg_amount,receiving_currency_Mexican Peso,0.0024232718
+584,receiver_log_avg_amount,receiving_currency_Brazil Real,0.0024205516
+585,previous_counterparty_count,receiving_currency_Brazil Real,0.0024110107
+586,payment_format_ACH,receiving_currency_Rupee,0.0024035494
+587,day_of_week,payment_currency_Shekel,0.0023796998
+588,transaction_hour,payment_currency_Bitcoin,0.0023666527
+589,sender_log_avg_amount,payment_currency_Ruble,0.002362265
+590,transaction_hour,receiver_has_currency_history,0.002324275
+591,sender_log_avg_amount,receiver_has_currency_history,0.002313876
+592,sender_historical_count,receiver_has_currency_history,0.002309105
+593,payment_format_Cash,payment_currency_Swiss Franc,0.0022924137
+594,sender_historical_count,payment_currency_Brazil Real,0.0022893236
+595,payment_format_Cash,payment_format_Credit Card,0.0022571844
+596,receiver_count_1h,receiving_currency_Bitcoin,0.0022554165
+597,previous_counterparty_count,payment_currency_Brazil Real,0.0022448837
+598,receiver_log_avg_amount,receiving_currency_Ruble,0.0022428469
+599,sender_historical_count,receiving_currency_Swiss Franc,0.0022411258
+600,payment_format_Cheque,receiving_currency_Yuan,0.0022370461
+601,receiver_log_recency,receiving_currency_Rupee,0.0022349046
+602,receiver_historical_count,receiving_currency_Ruble,0.0022328002
+603,sender_count_24h,receiving_currency_Yen,0.0021915375
+604,payment_format_Cheque,receiving_currency_Saudi Riyal,0.0021860125
+605,receiver_log_recency,receiving_currency_Bitcoin,0.0021816357
+606,cross_currency,receiver_log_recency,0.002179726
+607,day_of_week,payment_format_Reinvestment,0.0021792136
+608,receiver_count_1h,receiving_currency_Swiss Franc,0.0021703683
+609,sender_log_recency,receiving_currency_Bitcoin,0.0021354032
+610,receiver_count_1h,payment_currency_Swiss Franc,0.0021310782
+611,sender_count_24h,payment_format_Reinvestment,0.0021206597
+612,sender_has_currency_history,receiving_currency_US Dollar,0.0021183928
+613,previous_counterparty_count,receiving_currency_Australian Dollar,0.002113478
+614,receiver_count_24h,receiving_currency_Rupee,0.0020992905
+615,sender_count_24h,receiving_currency_Ruble,0.0020987852
+616,payment_format_ACH,payment_currency_Swiss Franc,0.0020984493
+617,sender_historical_count,payment_format_Bitcoin,0.0020924937
+618,payment_currency_Euro,receiving_currency_US Dollar,0.002089574
+619,receiver_log_recency,payment_currency_Mexican Peso,0.002084076
+620,payment_format_ACH,payment_format_Cash,0.0020831858
+621,payment_format_ACH,payment_currency_Shekel,0.0020748917
+622,transaction_hour,payment_currency_Mexican Peso,0.0020733243
+623,sender_log_recency,payment_currency_Australian Dollar,0.0020620346
+624,sender_log_recency,payment_format_Bitcoin,0.0020558292
+625,log_amount_paid,payment_currency_Shekel,0.0020346707
+626,receiver_log_recency,payment_currency_Rupee,0.0020308937
+627,payment_format_Cash,payment_currency_Yen,0.0020267302
+628,sender_count_1h,payment_currency_Ruble,0.0020260436
+629,day_of_week,sender_has_history,0.0020127145
+630,log_amount_received,payment_currency_Bitcoin,0.0019963451
+631,receiver_count_24h,sender_has_history,0.00198452
+632,payment_format_ACH,payment_currency_Australian Dollar,0.0019310798
+633,transaction_hour,receiving_currency_Mexican Peso,0.0019233802
+634,sender_count_24h,receiving_currency_Mexican Peso,0.0019215982
+635,sender_log_recency,receiver_has_currency_history,0.0019078413
+636,sender_count_1h,payment_currency_Rupee,0.0019058501
+637,day_of_week,receiving_currency_Swiss Franc,0.0018979831
+638,sender_count_1h,receiving_currency_Swiss Franc,0.0018973175
+639,sender_log_avg_amount,receiving_currency_Canadian Dollar,0.0018943632
+640,sender_log_avg_amount,payment_currency_Mexican Peso,0.0018932868
+641,same_bank,sender_count_1h,0.0018827608
+642,receiver_log_avg_amount,sender_has_history,0.0018748003
+643,log_amount_received,receiving_currency_Yen,0.001866758
+644,sender_log_recency,receiving_currency_Rupee,0.0018539169
+645,sender_has_currency_history,payment_currency_UK Pound,0.001847
+646,transaction_hour,payment_format_Reinvestment,0.0018452035
+647,same_bank,receiver_count_1h,0.0018399219
+648,payment_format_Credit Card,receiving_currency_Swiss Franc,0.0018339421
+649,log_amount_received,payment_currency_Brazil Real,0.0018254311
+650,log_amount_received,receiving_currency_Brazil Real,0.0018223865
+651,log_amount_received,receiving_currency_Rupee,0.0017984568
+652,payment_format_ACH,payment_currency_Ruble,0.001774715
+653,payment_format_Credit Card,payment_currency_Rupee,0.0017657935
+654,receiver_count_1h,payment_currency_Mexican Peso,0.0017535847
+655,receiver_count_24h,receiving_currency_Yuan,0.0017400868
+656,previous_counterparty_count,sender_has_history,0.0017388506
+657,same_account,receiver_log_recency,0.0017369203
+658,transaction_hour,payment_currency_Brazil Real,0.001733732
+659,log_amount_received,receiver_has_currency_history,0.0017325956
+660,sender_log_avg_amount,payment_currency_Brazil Real,0.0017208711
+661,payment_format_ACH,receiving_currency_Ruble,0.001719869
+662,payment_format_ACH,payment_format_Reinvestment,0.0017160157
+663,payment_format_Credit Card,receiving_currency_Saudi Riyal,0.0016924365
+664,sender_log_recency,payment_currency_UK Pound,0.0016803868
+665,receiver_log_avg_amount,payment_currency_Mexican Peso,0.0016799448
+666,log_amount_paid,receiver_has_currency_history,0.0016799062
+667,payment_format_ACH,receiving_currency_Yuan,0.0016656006
+668,sender_has_currency_history,payment_currency_US Dollar,0.0016650808
+669,payment_format_Cheque,receiving_currency_Euro,0.0016258233
+670,same_bank,payment_format_Credit Card,0.0016108528
+671,transaction_hour,receiving_currency_Bitcoin,0.0016060252
+672,payment_format_ACH,payment_format_Credit Card,0.0016059545
+673,sender_count_1h,receiver_has_currency_history,0.0015985594
+674,payment_currency_Saudi Riyal,receiving_currency_Euro,0.0015956297
+675,sender_count_1h,payment_currency_Canadian Dollar,0.0015812818
+676,sender_log_avg_amount,receiving_currency_Bitcoin,0.0015812424
+677,log_amount_paid,payment_currency_Ruble,0.0015735365
+678,receiver_historical_count,payment_currency_Brazil Real,0.0015577083
+679,sender_count_1h,receiving_currency_UK Pound,0.0015521998
+680,receiver_count_1h,receiving_currency_Yen,0.0015495694
+681,sender_count_24h,payment_currency_Canadian Dollar,0.0015470666
+682,payment_format_Credit Card,payment_currency_Ruble,0.0015464762
+683,log_amount_paid,payment_currency_Mexican Peso,0.0015131192
+684,payment_format_Cheque,receiving_currency_Brazil Real,0.0015100498
+685,same_account,cross_currency,0.0015012717
+686,same_bank,payment_format_ACH,0.0014935118
+687,receiver_historical_count,payment_currency_Yen,0.0014873046
+688,sender_has_currency_history,payment_format_Cheque,0.0014722267
+689,receiver_count_1h,sender_has_history,0.0014661087
+690,sender_count_24h,payment_currency_Brazil Real,0.0014465717
+691,payment_format_ACH,receiving_currency_Brazil Real,0.0014446361
+692,same_bank,payment_currency_Saudi Riyal,0.0014333165
+693,receiver_count_24h,receiving_currency_Shekel,0.0014310555
+694,previous_counterparty_count,payment_currency_Rupee,0.001417547
+695,day_of_week,receiving_currency_Rupee,0.0014142212
+696,payment_format_Cheque,payment_currency_Brazil Real,0.0014069137
+697,sender_count_24h,receiving_currency_Rupee,0.0013866937
+698,receiver_count_1h,receiving_currency_Australian Dollar,0.0013841662
+699,receiver_count_24h,payment_currency_Bitcoin,0.001381168
+700,payment_format_Cash,payment_format_Reinvestment,0.0013784383
+701,receiver_historical_count,receiving_currency_Bitcoin,0.0013631916
+702,sender_historical_count,payment_currency_UK Pound,0.0013550526
+703,receiver_log_recency,receiving_currency_Mexican Peso,0.0013542334
+704,same_bank,payment_currency_Euro,0.0013524726
+705,sender_log_recency,payment_currency_Ruble,0.001341945
+706,receiver_count_24h,receiving_currency_Brazil Real,0.0013385002
+707,receiver_count_24h,receiving_currency_Ruble,0.0013299456
+708,log_amount_paid,payment_format_Reinvestment,0.0013281107
+709,sender_historical_count,receiving_currency_Ruble,0.0013267734
+710,receiver_count_24h,payment_format_Bitcoin,0.0013197906
+711,sender_historical_count,receiving_currency_Canadian Dollar,0.0013091107
+712,sender_historical_count,payment_currency_Shekel,0.0013028337
+713,sender_log_recency,payment_format_Wire,0.0012986832
+714,payment_format_Credit Card,receiving_currency_Ruble,0.0012953773
+715,payment_format_Cash,payment_currency_Saudi Riyal,0.0012870361
+716,payment_format_Cash,receiving_currency_Saudi Riyal,0.0012811853
+717,sender_historical_count,receiving_currency_UK Pound,0.0012788683
+718,log_amount_paid,receiving_currency_Brazil Real,0.0012565434
+719,payment_format_Credit Card,receiving_currency_UK Pound,0.0012492309
+720,sender_count_1h,sender_has_history,0.0012465921
+721,day_of_week,payment_currency_Brazil Real,0.0012390689
+722,receiver_count_1h,payment_format_Bitcoin,0.0012383334
+723,receiver_count_24h,payment_currency_Yuan,0.0012273489
+724,sender_log_recency,payment_currency_Yen,0.0012205121
+725,receiver_count_24h,payment_currency_Shekel,0.0012155124
+726,payment_format_Cash,payment_currency_Euro,0.0012147293
+727,receiver_log_avg_amount,payment_currency_Yen,0.0012096037
+728,receiver_log_recency,receiver_has_currency_history,0.0012054791
+729,payment_format_ACH,payment_currency_UK Pound,0.0011993035
+730,payment_format_Cheque,receiving_currency_Ruble,0.0011956608
+731,receiver_log_recency,sender_has_history,0.001193859
+732,receiver_count_24h,payment_currency_Swiss Franc,0.0011794991
+733,day_of_week,payment_currency_Mexican Peso,0.0011544032
+734,sender_log_recency,receiving_currency_Mexican Peso,0.0011440859
+735,sender_count_24h,payment_currency_Rupee,0.0011055465
+736,day_of_week,receiver_has_currency_history,0.001102975
+737,cross_currency,sender_historical_count,0.0011013139
+738,sender_historical_count,receiving_currency_Rupee,0.0010986573
+739,receiver_has_currency_history,payment_currency_Euro,0.0010887355
+740,transaction_hour,payment_currency_Rupee,0.0010725141
+741,same_account,payment_currency_Euro,0.0010723218
+742,same_bank,same_account,0.0010702139
+743,day_of_week,cross_currency,0.0010634947
+744,same_account,receiver_count_1h,0.0010533533
+745,sender_log_avg_amount,receiving_currency_Australian Dollar,0.0010518803
+746,same_account,payment_format_ACH,0.0010288013
+747,sender_log_avg_amount,payment_currency_Rupee,0.0010066039
+748,receiver_log_avg_amount,receiver_has_currency_history,0.0010007779
+749,receiver_count_1h,payment_currency_Canadian Dollar,0.0009973075
+750,sender_has_currency_history,payment_currency_Saudi Riyal,0.0009797126
+751,transaction_hour,payment_currency_Yen,0.00095941464
+752,sender_log_recency,payment_currency_Brazil Real,0.0009519629
+753,payment_format_Cheque,receiving_currency_Mexican Peso,0.0009242458
+754,cross_currency,sender_count_1h,0.00089593994
+755,sender_log_recency,receiving_currency_Ruble,0.0008829231
+756,receiver_count_24h,payment_currency_Mexican Peso,0.0008802435
+757,receiver_historical_count,payment_currency_Mexican Peso,0.00087355194
+758,receiver_count_24h,receiving_currency_Bitcoin,0.00086249574
+759,receiver_log_recency,payment_format_Wire,0.0008373382
+760,sender_has_currency_history,receiving_currency_UK Pound,0.00082002475
+761,payment_format_Cash,receiving_currency_Euro,0.0008080474
+762,sender_has_currency_history,receiving_currency_Canadian Dollar,0.000807878
+763,payment_format_Credit Card,receiving_currency_Australian Dollar,0.00079484266
+764,log_amount_paid,cross_currency,0.00077466836
+765,sender_has_currency_history,receiving_currency_Shekel,0.00076845894
+766,cross_currency,sender_log_avg_amount,0.00076709053
+767,payment_format_Credit Card,payment_currency_US Dollar,0.0007665537
+768,transaction_hour,payment_format_Bitcoin,0.00074469653
+769,payment_format_ACH,payment_currency_Mexican Peso,0.00074316544
+770,sender_has_currency_history,payment_currency_Australian Dollar,0.0007373017
+771,receiver_count_1h,payment_currency_Australian Dollar,0.0007293017
+772,sender_has_currency_history,receiving_currency_Australian Dollar,0.00071407616
+773,same_bank,cross_currency,0.00070962915
+774,receiver_count_24h,payment_currency_Ruble,0.0007040794
+775,day_of_week,payment_currency_Yen,0.0007006328
+776,receiver_count_1h,receiving_currency_Mexican Peso,0.000699248
+777,receiving_currency_Euro,receiving_currency_Swiss Franc,0.00069127104
+778,payment_format_Cheque,receiving_currency_Rupee,0.00068672164
+779,receiver_count_1h,payment_currency_Yuan,0.0006854038
+780,payment_currency_Euro,payment_currency_Swiss Franc,0.0006854017
+781,payment_format_Cash,receiving_currency_Australian Dollar,0.00066576025
+782,sender_count_24h,receiver_has_currency_history,0.00066388847
+783,sender_has_currency_history,payment_currency_Yen,0.00065524946
+784,transaction_hour,receiving_currency_Brazil Real,0.0006492628
+785,receiver_count_1h,payment_currency_Shekel,0.0006458221
+786,day_of_week,receiving_currency_Australian Dollar,0.0006436846
+787,receiver_count_24h,receiving_currency_Mexican Peso,0.00063537544
+788,receiver_has_currency_history,payment_format_ACH,0.0006282042
+789,sender_count_24h,receiving_currency_Canadian Dollar,0.00061967253
+790,sender_count_1h,receiving_currency_Canadian Dollar,0.00061933504
+791,payment_format_Cheque,payment_currency_Rupee,0.0006089315
+792,payment_currency_US Dollar,receiving_currency_Shekel,0.00060870615
+793,same_account,payment_format_Cash,0.000604909
+794,sender_log_recency,receiving_currency_Brazil Real,0.00060103275
+795,payment_currency_Ruble,payment_currency_Yen,0.0005835495
+796,receiver_historical_count,receiving_currency_Brazil Real,0.0005782306
+797,sender_historical_count,payment_currency_Rupee,0.000576803
+798,receiver_count_1h,receiving_currency_UK Pound,0.00056995766
+799,payment_format_Cheque,receiving_currency_Shekel,0.0005692598
+800,payment_format_Cash,payment_currency_Shekel,0.0005681851
+801,sender_log_recency,payment_currency_Mexican Peso,0.00056483963
+802,receiver_historical_count,sender_has_history,0.0005573612
+803,payment_format_Credit Card,payment_currency_Euro,0.00055388955
+804,receiver_count_1h,receiving_currency_Shekel,0.0005514695
+805,previous_counterparty_count,payment_currency_Bitcoin,0.0005483712
+806,payment_currency_Euro,receiving_currency_Rupee,0.0005449785
+807,sender_count_24h,receiving_currency_UK Pound,0.0005415998
+808,payment_format_Cash,receiving_currency_US Dollar,0.00052920927
+809,previous_counterparty_count,receiver_has_currency_history,0.0005271362
+810,receiver_count_1h,payment_currency_Brazil Real,0.0005261538
+811,payment_format_ACH,receiving_currency_Australian Dollar,0.0005210107
+812,sender_count_1h,receiving_currency_Ruble,0.00051926216
+813,payment_format_Cheque,payment_currency_Yuan,0.00051839947
+814,payment_format_Cash,payment_currency_Rupee,0.00050772296
+815,payment_format_Reinvestment,receiving_currency_Saudi Riyal,0.0005056291
+816,payment_format_Cheque,payment_currency_Bitcoin,0.0005032023
+817,payment_currency_Canadian Dollar,receiving_currency_Euro,0.0004998482
+818,sender_count_1h,receiving_currency_Brazil Real,0.00049881433
+819,sender_count_1h,receiving_currency_Rupee,0.00049777934
+820,same_account,payment_format_Reinvestment,0.00049155497
+821,receiver_count_1h,receiving_currency_Brazil Real,0.00048678124
+822,receiver_count_1h,receiving_currency_Ruble,0.00048540757
+823,cross_currency,receiver_historical_count,0.00047909038
+824,sender_has_currency_history,receiving_currency_Swiss Franc,0.0004779927
+825,payment_currency_Brazil Real,receiving_currency_Euro,0.0004596026
+826,sender_has_history,payment_currency_Australian Dollar,0.00044807128
+827,sender_count_24h,receiving_currency_Australian Dollar,0.0004422417
+828,cross_currency,sender_has_currency_history,0.0004315567
+829,receiver_has_currency_history,receiving_currency_Euro,0.00042986718
+830,same_bank,receiving_currency_Canadian Dollar,0.0004274835
+831,sender_has_currency_history,payment_currency_Canadian Dollar,0.00042728876
+832,cross_currency,receiver_log_avg_amount,0.0004251237
+833,same_account,receiver_count_24h,0.00041974857
+834,sender_has_history,receiving_currency_Euro,0.00041348924
+835,sender_has_currency_history,payment_currency_Rupee,0.0004110247
+836,payment_currency_Euro,receiving_currency_Yuan,0.0004091499
+837,day_of_week,payment_currency_Ruble,0.00040709027
+838,sender_has_currency_history,receiving_currency_Saudi Riyal,0.0003974665
+839,receiver_has_currency_history,receiving_currency_US Dollar,0.00038739856
+840,receiving_currency_Ruble,receiving_currency_UK Pound,0.00038667955
+841,payment_format_ACH,receiving_currency_Canadian Dollar,0.0003860179
+842,receiver_count_1h,receiving_currency_Rupee,0.0003832411
+843,sender_has_currency_history,payment_currency_Euro,0.0003826355
+844,receiver_count_1h,payment_currency_UK Pound,0.00037439447
+845,payment_format_Cash,receiving_currency_Shekel,0.00037273194
+846,payment_format_Credit Card,payment_currency_Swiss Franc,0.00036903293
+847,payment_format_Cheque,receiving_currency_UK Pound,0.0003687565
+848,receiver_log_avg_amount,payment_format_Reinvestment,0.00036707398
+849,payment_format_Cheque,payment_currency_Yen,0.0003657156
+850,receiver_historical_count,payment_format_Reinvestment,0.0003631662
+851,sender_count_1h,receiving_currency_Mexican Peso,0.00035732717
+852,payment_format_Cheque,payment_currency_Australian Dollar,0.00035623752
+853,same_account,payment_currency_Saudi Riyal,0.00035594244
+854,payment_format_Cash,payment_currency_Ruble,0.00034497795
+855,same_bank,receiving_currency_Euro,0.0003431121
+856,payment_currency_US Dollar,receiving_currency_Yuan,0.00034152638
+857,receiver_count_1h,payment_currency_Yen,0.00034150458
+858,receiver_count_24h,payment_format_Wire,0.00033696738
+859,payment_currency_Canadian Dollar,payment_currency_Euro,0.00033582133
+860,sender_has_currency_history,receiving_currency_Rupee,0.00033040755
+861,receiver_count_1h,payment_currency_Bitcoin,0.00032329746
+862,sender_has_history,payment_currency_Yen,0.0003220309
+863,sender_has_currency_history,receiving_currency_Ruble,0.00031438895
+864,payment_currency_Euro,payment_currency_Yen,0.00031380134
+865,sender_historical_count,receiving_currency_Brazil Real,0.00031217525
+866,receiver_count_1h,receiving_currency_Yuan,0.00031180948
+867,payment_currency_US Dollar,receiving_currency_Swiss Franc,0.00030860037
+868,payment_format_Credit Card,receiving_currency_Shekel,0.00030704922
+869,payment_currency_Saudi Riyal,receiving_currency_US Dollar,0.00030596048
+870,receiving_currency_Rupee,receiving_currency_US Dollar,0.00030521312
+871,sender_has_history,payment_format_Cheque,0.0002950525
+872,log_amount_received,same_account,0.0002883876
+873,payment_currency_Swiss Franc,payment_currency_US Dollar,0.00028704916
+874,receiver_count_24h,payment_format_Reinvestment,0.00028697503
+875,sender_count_24h,sender_has_history,0.00028584994
+876,payment_currency_Canadian Dollar,payment_currency_US Dollar,0.00028264633
+877,transaction_hour,payment_format_Wire,0.00028193346
+878,cross_currency,payment_currency_Euro,0.00028169548
+879,sender_has_currency_history,payment_format_Credit Card,0.00028003787
+880,payment_format_Reinvestment,payment_currency_Saudi Riyal,0.00027926004
+881,payment_format_Reinvestment,payment_format_Wire,0.0002781781
+882,sender_count_24h,receiving_currency_Bitcoin,0.00027245737
+883,receiver_historical_count,payment_format_Wire,0.00027244515
+884,payment_format_Cheque,receiving_currency_Yen,0.00027232143
+885,sender_historical_count,receiving_currency_Mexican Peso,0.0002704552
+886,payment_currency_Euro,receiving_currency_Canadian Dollar,0.00027016783
+887,same_bank,sender_has_currency_history,0.00026807695
+888,payment_format_Credit Card,payment_format_Wire,0.00026635118
+889,same_bank,payment_format_Cash,0.00026438685
+890,sender_has_history,payment_currency_UK Pound,0.00026416723
+891,payment_currency_US Dollar,receiving_currency_UK Pound,0.0002593788
+892,payment_currency_Shekel,payment_currency_US Dollar,0.00025269864
+893,receiving_currency_Saudi Riyal,receiving_currency_Yen,0.0002525643
+894,payment_currency_UK Pound,receiving_currency_US Dollar,0.0002470362
+895,same_bank,receiving_currency_Saudi Riyal,0.00024637653
+896,payment_format_Credit Card,payment_currency_Mexican Peso,0.00024573607
+897,payment_currency_Yuan,receiving_currency_Shekel,0.00024416475
+898,payment_currency_Mexican Peso,receiving_currency_Australian Dollar,0.00024390554
+899,payment_format_ACH,receiving_currency_UK Pound,0.00024237014
+900,payment_currency_Euro,payment_currency_Shekel,0.00023940673
+901,payment_currency_Euro,receiving_currency_Euro,0.00023796232
+902,receiver_has_currency_history,payment_currency_US Dollar,0.00023724139
+903,sender_has_currency_history,payment_currency_Shekel,0.0002275136
+904,payment_currency_Saudi Riyal,payment_currency_US Dollar,0.00022668444
+905,payment_format_Credit Card,receiving_currency_Yuan,0.00022257079
+906,log_amount_paid,receiver_has_history,0.00022233791
+907,payment_currency_Euro,receiving_currency_Australian Dollar,0.00022204602
+908,payment_format_ACH,receiving_currency_Mexican Peso,0.00021530781
+909,payment_currency_UK Pound,payment_currency_US Dollar,0.00021122405
+910,sender_log_recency,receiver_has_history,0.00021066029
+911,sender_has_history,receiving_currency_Australian Dollar,0.00020965481
+912,receiver_has_currency_history,payment_format_Cash,0.00020955504
+913,payment_currency_US Dollar,receiving_currency_Mexican Peso,0.0002093352
+914,receiver_log_recency,payment_format_Reinvestment,0.00020621462
+915,same_bank,payment_currency_Shekel,0.00020164397
+916,cross_currency,receiving_currency_Saudi Riyal,0.00020056317
+917,sender_has_currency_history,receiving_currency_Yuan,0.00019979432
+918,payment_format_Credit Card,payment_currency_Yen,0.00019953647
+919,same_bank,payment_format_Bitcoin,0.00019925764
+920,sender_has_history,receiving_currency_Rupee,0.00019877424
+921,sender_log_avg_amount,payment_format_Wire,0.00019617112
+922,payment_format_Credit Card,receiving_currency_Yen,0.00018920662
+923,same_bank,receiving_currency_Ruble,0.00018760962
+924,transaction_hour,cross_currency,0.00018503901
+925,receiving_currency_Shekel,receiving_currency_Yuan,0.0001822859
+926,sender_historical_count,receiver_has_history,0.00017833918
+927,payment_currency_Canadian Dollar,receiving_currency_US Dollar,0.00017800581
+928,cross_currency,payment_format_Reinvestment,0.00017555742
+929,sender_has_currency_history,receiver_has_currency_history,0.00017308605
+930,payment_currency_US Dollar,receiving_currency_Yen,0.00017190902
+931,cross_currency,payment_currency_Saudi Riyal,0.00016850367
+932,receiving_currency_Euro,receiving_currency_UK Pound,0.00016834472
+933,payment_format_Credit Card,receiving_currency_Brazil Real,0.00016781256
+934,payment_format_Cheque,payment_format_Reinvestment,0.00016679909
+935,payment_format_Credit Card,payment_currency_Canadian Dollar,0.00016585598
+936,log_amount_received,receiver_has_history,0.00016358348
+937,transaction_hour,same_account,0.00016087787
+938,payment_currency_UK Pound,receiving_currency_Saudi Riyal,0.00015487037
+939,payment_currency_Shekel,payment_currency_UK Pound,0.00015460319
+940,receiving_currency_Euro,receiving_currency_Shekel,0.00015312414
+941,sender_has_currency_history,payment_currency_Swiss Franc,0.00015198486
+942,sender_count_24h,receiver_has_history,0.00015094076
+943,sender_has_history,payment_currency_Rupee,0.00014925296
+944,payment_format_Cash,payment_currency_Canadian Dollar,0.0001476141
+945,log_amount_received,payment_format_Wire,0.00014609666
+946,receiver_has_currency_history,receiving_currency_UK Pound,0.0001460304
+947,payment_currency_Saudi Riyal,receiving_currency_Brazil Real,0.00014416518
+948,sender_has_history,receiving_currency_Yuan,0.00014358276
+949,same_account,sender_has_currency_history,0.00014215223
+950,receiver_count_1h,payment_currency_Rupee,0.00014014682
+951,payment_currency_Euro,receiving_currency_Saudi Riyal,0.0001380372
+952,sender_has_currency_history,receiving_currency_Mexican Peso,0.00013715832
+953,receiving_currency_Swiss Franc,receiving_currency_Yen,0.0001371276
+954,sender_has_history,payment_currency_Swiss Franc,0.00013670242
+955,payment_currency_Rupee,payment_currency_US Dollar,0.00013367402
+956,receiver_has_history,sender_has_currency_history,0.0001335258
+957,receiver_log_avg_amount,payment_format_Wire,0.00013207315
+958,sender_has_currency_history,payment_currency_Brazil Real,0.00013190365
+959,same_bank,receiving_currency_Yuan,0.00013052937
+960,payment_currency_Canadian Dollar,payment_currency_Saudi Riyal,0.00012860203
+961,payment_currency_Euro,receiving_currency_Shekel,0.00012816773
+962,sender_has_currency_history,payment_format_Cash,0.00012590484
+963,receiving_currency_Australian Dollar,receiving_currency_Euro,0.00012544228
+964,payment_format_Cash,receiving_currency_Ruble,0.00012484152
+965,payment_currency_Euro,payment_currency_Yuan,0.00012404205
+966,same_bank,payment_currency_Canadian Dollar,0.00012383722
+967,payment_format_Wire,receiving_currency_UK Pound,0.00012265303
+968,sender_log_avg_amount,receiver_has_history,0.00012127098
+969,payment_currency_Yuan,receiving_currency_Rupee,0.00012053919
+970,sender_has_history,receiving_currency_Swiss Franc,0.00012019065
+971,payment_currency_Ruble,payment_currency_Shekel,0.000120066514
+972,receiver_has_history,receiving_currency_US Dollar,0.00011883542
+973,receiver_count_24h,receiver_has_currency_history,0.000114666276
+974,cross_currency,receiver_count_1h,0.00011414928
+975,same_bank,payment_currency_Bitcoin,0.000112555725
+976,payment_format_Cash,receiving_currency_Rupee,0.000111455425
+977,payment_format_Cash,receiving_currency_Canadian Dollar,0.00011034528
+978,previous_counterparty_count,receiver_has_history,0.000109044995
+979,receiving_currency_Euro,receiving_currency_Yuan,0.00010846405
+980,day_of_week,receiving_currency_Brazil Real,0.00010642929
+981,payment_currency_US Dollar,receiving_currency_Saudi Riyal,0.000105721665
+982,receiving_currency_Canadian Dollar,receiving_currency_US Dollar,0.00010547041
+983,same_bank,payment_currency_UK Pound,0.00010501356
+984,payment_format_Cash,receiving_currency_Mexican Peso,0.00010402611
+985,receiver_has_currency_history,receiving_currency_Canadian Dollar,0.00010164747
+986,payment_currency_Saudi Riyal,receiving_currency_Yen,0.00010153311
+987,payment_currency_US Dollar,receiving_currency_Ruble,0.00010083514
+988,payment_format_Cash,payment_currency_US Dollar,0.00010035141
+989,payment_format_Cheque,receiving_currency_Canadian Dollar,9.932835e-05
+990,payment_currency_Mexican Peso,payment_currency_Shekel,9.871412e-05
+991,payment_currency_Ruble,payment_currency_Swiss Franc,9.81977e-05
+992,sender_historical_count,payment_format_Wire,9.7593154e-05
+993,payment_currency_Saudi Riyal,receiving_currency_Canadian Dollar,9.6433454e-05
+994,receiver_count_1h,payment_currency_Ruble,9.600035e-05
+995,cross_currency,sender_count_24h,9.430676e-05
+996,receiver_count_1h,payment_format_Reinvestment,9.4224226e-05
+997,payment_currency_UK Pound,receiving_currency_Yen,9.284458e-05
+998,payment_format_Credit Card,payment_currency_Australian Dollar,9.190168e-05
+999,payment_format_Cash,payment_format_Wire,8.9463145e-05
+1000,payment_currency_Ruble,payment_currency_UK Pound,8.924853e-05
+1001,receiving_currency_Saudi Riyal,receiving_currency_Shekel,8.906456e-05
+1002,payment_format_Cash,payment_currency_Australian Dollar,8.837006e-05
+1003,payment_currency_Mexican Peso,payment_currency_Yuan,8.770132e-05
+1004,payment_currency_Shekel,receiving_currency_Euro,8.75065e-05
+1005,payment_currency_Shekel,receiving_currency_Yen,8.670802e-05
+1006,payment_currency_Rupee,receiving_currency_US Dollar,8.6065615e-05
+1007,transaction_hour,receiver_has_history,8.471183e-05
+1008,payment_currency_Shekel,receiving_currency_Swiss Franc,8.387459e-05
+1009,payment_currency_Bitcoin,payment_currency_Brazil Real,8.18347e-05
+1010,same_bank,payment_currency_US Dollar,8.141142e-05
+1011,receiver_has_currency_history,payment_currency_Swiss Franc,8.115898e-05
+1012,payment_currency_Yuan,receiving_currency_Yen,7.86049e-05
+1013,payment_currency_Bitcoin,payment_currency_Canadian Dollar,7.774075e-05
+1014,sender_has_history,receiving_currency_Ruble,7.746306e-05
+1015,payment_currency_US Dollar,payment_currency_Yen,7.734957e-05
+1016,payment_currency_Ruble,payment_currency_Rupee,7.682418e-05
+1017,receiving_currency_Ruble,receiving_currency_Yuan,7.681574e-05
+1018,payment_currency_Saudi Riyal,receiving_currency_Mexican Peso,7.637699e-05
+1019,receiving_currency_Australian Dollar,receiving_currency_Swiss Franc,7.567627e-05
+1020,payment_currency_Euro,payment_currency_Mexican Peso,7.473806e-05
+1021,payment_currency_Euro,receiving_currency_Ruble,7.466781e-05
+1022,day_of_week,payment_format_Wire,7.421459e-05
+1023,receiving_currency_US Dollar,receiving_currency_Yuan,7.408815e-05
+1024,payment_format_Reinvestment,payment_currency_US Dollar,7.190197e-05
+1025,receiving_currency_Canadian Dollar,receiving_currency_Swiss Franc,7.142401e-05
+1026,receiving_currency_Canadian Dollar,receiving_currency_Rupee,6.966259e-05
+1027,payment_currency_UK Pound,receiving_currency_Shekel,6.884963e-05
+1028,receiving_currency_Saudi Riyal,receiving_currency_Yuan,6.812612e-05
+1029,payment_currency_Saudi Riyal,receiving_currency_Ruble,6.724222e-05
+1030,sender_has_history,receiving_currency_Saudi Riyal,6.700542e-05
+1031,payment_currency_Australian Dollar,receiving_currency_Swiss Franc,6.6696266e-05
+1032,receiver_count_24h,receiver_has_history,6.564684e-05
+1033,payment_currency_Canadian Dollar,receiving_currency_Shekel,6.530183e-05
+1034,payment_currency_Rupee,payment_currency_Shekel,6.504486e-05
+1035,receiving_currency_Australian Dollar,receiving_currency_US Dollar,6.4819455e-05
+1036,payment_currency_Canadian Dollar,receiving_currency_Ruble,6.4060354e-05
+1037,same_account,payment_currency_US Dollar,6.390662e-05
+1038,receiving_currency_Brazil Real,receiving_currency_Mexican Peso,6.2142404e-05
+1039,payment_currency_Swiss Franc,receiving_currency_Euro,6.21187e-05
+1040,sender_has_currency_history,payment_currency_Mexican Peso,6.191746e-05
+1041,payment_currency_Shekel,payment_currency_Yuan,6.173344e-05
+1042,payment_format_Credit Card,receiving_currency_Mexican Peso,6.160636e-05
+1043,same_account,receiving_currency_US Dollar,6.1021674e-05
+1044,payment_currency_UK Pound,receiving_currency_Canadian Dollar,6.1017534e-05
+1045,payment_currency_Swiss Franc,receiving_currency_Canadian Dollar,6.0772378e-05
+1046,same_bank,receiving_currency_US Dollar,6.0241357e-05
+1047,receiving_currency_UK Pound,receiving_currency_Yuan,5.9938386e-05
+1048,payment_format_Cash,payment_currency_UK Pound,5.9219412e-05
+1049,payment_currency_Ruble,receiving_currency_Yen,5.8398105e-05
+1050,sender_count_1h,receiver_has_history,5.791303e-05
+1051,receiving_currency_Swiss Franc,receiving_currency_Yuan,5.663455e-05
+1052,payment_currency_Saudi Riyal,payment_currency_UK Pound,5.5845157e-05
+1053,cross_currency,payment_currency_Yuan,5.5603927e-05
+1054,payment_format_Credit Card,receiving_currency_Bitcoin,5.5087326e-05
+1055,payment_currency_Swiss Franc,receiving_currency_Yuan,5.5045086e-05
+1056,same_account,receiving_currency_Brazil Real,5.4678978e-05
+1057,payment_currency_Rupee,receiving_currency_Shekel,5.36266e-05
+1058,receiving_currency_Ruble,receiving_currency_Saudi Riyal,5.34732e-05
+1059,same_bank,payment_currency_Rupee,5.2812364e-05
+1060,payment_format_Cheque,payment_currency_Mexican Peso,5.22599e-05
+1061,payment_format_Bitcoin,payment_currency_Brazil Real,5.198548e-05
+1062,payment_currency_Mexican Peso,receiving_currency_Swiss Franc,5.1965286e-05
+1063,payment_currency_Canadian Dollar,receiving_currency_UK Pound,5.195688e-05
+1064,payment_currency_US Dollar,receiving_currency_Canadian Dollar,5.037467e-05
+1065,cross_currency,receiver_count_24h,4.897965e-05
+1066,payment_currency_Brazil Real,receiving_currency_Bitcoin,4.8191683e-05
+1067,payment_currency_Saudi Riyal,receiving_currency_Rupee,4.6742138e-05
+1068,receiving_currency_Euro,receiving_currency_Saudi Riyal,4.65078e-05
+1069,payment_currency_Euro,receiving_currency_Yen,4.638434e-05
+1070,payment_currency_Brazil Real,receiving_currency_US Dollar,4.615064e-05
+1071,receiving_currency_Canadian Dollar,receiving_currency_Shekel,4.5194196e-05
+1072,payment_currency_Saudi Riyal,receiving_currency_Swiss Franc,4.5146327e-05
+1073,sender_has_history,receiving_currency_UK Pound,4.334266e-05
+1074,payment_currency_Australian Dollar,payment_currency_Yuan,4.3269283e-05
+1075,sender_has_history,receiving_currency_Mexican Peso,4.259787e-05
+1076,sender_count_1h,payment_format_Wire,4.2104257e-05
+1077,payment_currency_Brazil Real,payment_currency_Saudi Riyal,4.1951276e-05
+1078,payment_currency_US Dollar,payment_currency_Yuan,4.1847696e-05
+1079,payment_currency_Canadian Dollar,receiving_currency_Swiss Franc,4.112078e-05
+1080,receiving_currency_UK Pound,receiving_currency_US Dollar,4.0896066e-05
+1081,payment_currency_US Dollar,receiving_currency_US Dollar,4.0582585e-05
+1082,payment_currency_Yen,receiving_currency_Rupee,4.0516312e-05
+1083,payment_currency_Ruble,receiving_currency_Rupee,3.9141276e-05
+1084,payment_currency_Shekel,receiving_currency_Mexican Peso,3.9073322e-05
+1085,payment_currency_Canadian Dollar,payment_currency_Yuan,3.8360075e-05
+1086,cross_currency,sender_has_history,3.829993e-05
+1087,payment_currency_Euro,payment_currency_UK Pound,3.7580474e-05
+1088,receiver_has_history,payment_format_ACH,3.7324084e-05
+1089,receiving_currency_Euro,receiving_currency_Yen,3.7217116e-05
+1090,payment_currency_Yen,receiving_currency_US Dollar,3.627845e-05
+1091,payment_currency_Australian Dollar,payment_currency_Mexican Peso,3.6172787e-05
+1092,payment_currency_Canadian Dollar,receiving_currency_Mexican Peso,3.6130605e-05
+1093,same_bank,receiving_currency_UK Pound,3.6087815e-05
+1094,receiving_currency_Yen,receiving_currency_Yuan,3.589552e-05
+1095,payment_currency_Canadian Dollar,payment_currency_Mexican Peso,3.5766665e-05
+1096,payment_currency_Mexican Peso,receiving_currency_US Dollar,3.550257e-05
+1097,payment_currency_Saudi Riyal,receiving_currency_Yuan,3.4728717e-05
+1098,receiving_currency_Rupee,receiving_currency_Yen,3.4672037e-05
+1099,receiving_currency_Australian Dollar,receiving_currency_Saudi Riyal,3.4581277e-05
+1100,receiving_currency_Australian Dollar,receiving_currency_Canadian Dollar,3.334424e-05
+1101,payment_currency_Ruble,payment_currency_Yuan,3.2989636e-05
+1102,payment_currency_Ruble,receiving_currency_US Dollar,3.2775657e-05
+1103,payment_currency_Ruble,receiving_currency_Euro,3.257829e-05
+1104,payment_currency_Mexican Peso,payment_currency_US Dollar,3.256239e-05
+1105,payment_currency_Australian Dollar,receiving_currency_Mexican Peso,3.251007e-05
+1106,receiver_has_history,receiving_currency_Euro,3.2224212e-05
+1107,same_account,payment_currency_Yuan,3.2098662e-05
+1108,same_bank,payment_currency_Yuan,3.203494e-05
+1109,payment_currency_Australian Dollar,payment_currency_Saudi Riyal,3.1660064e-05
+1110,payment_currency_Ruble,receiving_currency_Yuan,3.1538228e-05
+1111,payment_currency_UK Pound,payment_currency_Yuan,3.1457763e-05
+1112,receiver_has_currency_history,payment_currency_UK Pound,3.120983e-05
+1113,same_bank,receiving_currency_Yen,3.056193e-05
+1114,payment_currency_Saudi Riyal,payment_currency_Yuan,2.9153387e-05
+1115,day_of_week,receiver_has_history,2.8778752e-05
+1116,receiving_currency_Ruble,receiving_currency_Shekel,2.8773333e-05
+1117,payment_currency_Swiss Franc,receiving_currency_Australian Dollar,2.8368488e-05
+1118,payment_format_Reinvestment,payment_currency_Ruble,2.8040375e-05
+1119,payment_currency_Shekel,receiving_currency_US Dollar,2.7675207e-05
+1120,payment_currency_Yuan,receiving_currency_US Dollar,2.7302443e-05
+1121,receiving_currency_Canadian Dollar,receiving_currency_Mexican Peso,2.6000798e-05
+1122,payment_format_Reinvestment,receiving_currency_Shekel,2.4915404e-05
+1123,same_bank,sender_has_history,2.4383316e-05
+1124,payment_currency_Mexican Peso,receiving_currency_Saudi Riyal,2.3354178e-05
+1125,payment_currency_Saudi Riyal,receiving_currency_Bitcoin,2.3264021e-05
+1126,same_account,payment_currency_Mexican Peso,2.3121165e-05
+1127,sender_has_history,payment_currency_Yuan,2.309631e-05
+1128,payment_currency_UK Pound,receiving_currency_Australian Dollar,2.2890445e-05
+1129,payment_currency_Saudi Riyal,receiving_currency_Shekel,2.266222e-05
+1130,receiving_currency_Shekel,receiving_currency_UK Pound,2.2484244e-05
+1131,payment_currency_Canadian Dollar,payment_currency_UK Pound,2.2244836e-05
+1132,payment_format_Reinvestment,payment_currency_Bitcoin,2.152604e-05
+1133,payment_format_Wire,receiving_currency_Canadian Dollar,2.1480475e-05
+1134,receiving_currency_US Dollar,receiving_currency_Yen,2.0928384e-05
+1135,payment_currency_Yuan,receiving_currency_Canadian Dollar,2.069552e-05
+1136,payment_currency_Shekel,payment_currency_Yen,1.9619516e-05
+1137,payment_currency_Rupee,receiving_currency_Saudi Riyal,1.9445542e-05
+1138,payment_currency_Rupee,receiving_currency_UK Pound,1.936158e-05
+1139,receiver_has_currency_history,payment_currency_Yen,1.889206e-05
+1140,payment_currency_Swiss Franc,receiving_currency_Mexican Peso,1.847148e-05
+1141,receiving_currency_Australian Dollar,receiving_currency_Ruble,1.842985e-05
+1142,payment_format_Credit Card,payment_currency_UK Pound,1.8299072e-05
+1143,receiving_currency_Canadian Dollar,receiving_currency_UK Pound,1.8277995e-05
+1144,payment_currency_Mexican Peso,receiving_currency_Euro,1.8272964e-05
+1145,payment_currency_Yuan,receiving_currency_Euro,1.8021032e-05
+1146,sender_has_currency_history,payment_currency_Yuan,1.7782875e-05
+1147,payment_currency_Euro,payment_currency_Rupee,1.762952e-05
+1148,payment_currency_Rupee,receiving_currency_Euro,1.737623e-05
+1149,receiving_currency_Canadian Dollar,receiving_currency_Euro,1.6812237e-05
+1150,payment_currency_Rupee,payment_currency_Yuan,1.650309e-05
+1151,receiving_currency_Saudi Riyal,receiving_currency_Swiss Franc,1.62663e-05
+1152,payment_currency_Canadian Dollar,receiving_currency_Yen,1.6212074e-05
+1153,receiving_currency_Euro,receiving_currency_Rupee,1.5844495e-05
+1154,sender_has_history,receiving_currency_Brazil Real,1.5727295e-05
+1155,payment_format_ACH,payment_format_Wire,1.5530533e-05
+1156,payment_currency_Yen,payment_currency_Yuan,1.550864e-05
+1157,payment_format_Cheque,payment_currency_Ruble,1.5202481e-05
+1158,same_account,receiving_currency_Mexican Peso,1.5048572e-05
+1159,receiving_currency_Mexican Peso,receiving_currency_Ruble,1.50162095e-05
+1160,receiving_currency_Canadian Dollar,receiving_currency_Yuan,1.4867937e-05
+1161,same_account,payment_currency_Shekel,1.4478449e-05
+1162,receiving_currency_Australian Dollar,receiving_currency_UK Pound,1.4342147e-05
+1163,same_account,receiving_currency_Yen,1.4244197e-05
+1164,payment_currency_Brazil Real,receiving_currency_Rupee,1.3702508e-05
+1165,payment_format_Wire,receiving_currency_Yuan,1.3682546e-05
+1166,sender_has_currency_history,receiving_currency_Yen,1.3068848e-05
+1167,payment_currency_Bitcoin,payment_currency_Saudi Riyal,1.2557056e-05
+1168,payment_currency_Saudi Riyal,receiving_currency_UK Pound,1.2541729e-05
+1169,payment_format_Cash,payment_currency_Mexican Peso,1.2475092e-05
+1170,same_account,payment_currency_UK Pound,1.24124e-05
+1171,payment_format_Reinvestment,receiving_currency_Ruble,1.2177721e-05
+1172,payment_currency_Bitcoin,payment_currency_Euro,1.2037371e-05
+1173,payment_currency_Bitcoin,payment_currency_US Dollar,1.1965611e-05
+1174,payment_currency_Euro,receiving_currency_Swiss Franc,1.1760252e-05
+1175,cross_currency,receiving_currency_US Dollar,1.1751645e-05
+1176,receiver_count_1h,payment_format_Wire,1.1683536e-05
+1177,receiving_currency_Brazil Real,receiving_currency_Canadian Dollar,1.1295622e-05
+1178,payment_format_Reinvestment,receiving_currency_UK Pound,1.0808805e-05
+1179,payment_currency_Australian Dollar,payment_currency_Canadian Dollar,1.0774931e-05
+1180,payment_currency_Yen,receiving_currency_Shekel,1.07578935e-05
+1181,payment_currency_Saudi Riyal,payment_currency_Shekel,1.0703307e-05
+1182,receiver_count_1h,receiver_has_currency_history,1.0464701e-05
+1183,payment_currency_Saudi Riyal,receiving_currency_Australian Dollar,1.0348766e-05
+1184,receiving_currency_Canadian Dollar,receiving_currency_Yen,1.0276146e-05
+1185,payment_currency_Rupee,receiving_currency_Yen,1.0072382e-05
+1186,payment_currency_Yen,receiving_currency_Mexican Peso,9.939969e-06
+1187,receiving_currency_Ruble,receiving_currency_Swiss Franc,9.81755e-06
+1188,payment_currency_Australian Dollar,receiving_currency_Yen,9.7544635e-06
+1189,payment_currency_Brazil Real,payment_currency_Canadian Dollar,9.741969e-06
+1190,payment_format_Reinvestment,receiving_currency_Yuan,9.681429e-06
+1191,receiver_log_avg_amount,receiver_has_history,9.420882e-06
+1192,payment_currency_Shekel,receiving_currency_UK Pound,9.3811905e-06
+1193,payment_currency_Swiss Franc,payment_currency_UK Pound,9.291454e-06
+1194,receiving_currency_Shekel,receiving_currency_US Dollar,9.237038e-06
+1195,payment_currency_Brazil Real,payment_currency_Shekel,9.189843e-06
+1196,receiving_currency_Australian Dollar,receiving_currency_Mexican Peso,9.036829e-06
+1197,payment_currency_Australian Dollar,receiving_currency_Canadian Dollar,8.994164e-06
+1198,payment_currency_Australian Dollar,payment_currency_Rupee,8.7886865e-06
+1199,payment_format_Wire,receiving_currency_Ruble,8.766734e-06
+1200,receiver_has_history,payment_format_Credit Card,8.722654e-06
+1201,same_account,payment_currency_Rupee,8.661245e-06
+1202,payment_currency_US Dollar,receiving_currency_Rupee,8.530025e-06
+1203,receiving_currency_Mexican Peso,receiving_currency_Saudi Riyal,8.400308e-06
+1204,receiving_currency_Rupee,receiving_currency_UK Pound,8.377601e-06
+1205,payment_currency_Saudi Riyal,payment_currency_Swiss Franc,8.104082e-06
+1206,payment_currency_Yen,receiving_currency_Ruble,7.883567e-06
+1207,payment_currency_Shekel,receiving_currency_Saudi Riyal,7.833657e-06
+1208,payment_currency_Brazil Real,receiving_currency_Yen,7.828874e-06
+1209,payment_currency_Brazil Real,receiving_currency_Mexican Peso,7.797009e-06
+1210,payment_currency_Yen,receiving_currency_Yuan,7.639221e-06
+1211,payment_currency_Swiss Franc,receiving_currency_Saudi Riyal,7.4801205e-06
+1212,payment_currency_Australian Dollar,payment_currency_UK Pound,7.426038e-06
+1213,receiving_currency_Shekel,receiving_currency_Swiss Franc,7.4059317e-06
+1214,payment_currency_Australian Dollar,payment_currency_Shekel,7.3645997e-06
+1215,payment_currency_Mexican Peso,payment_currency_Yen,7.1577683e-06
+1216,receiver_has_currency_history,receiving_currency_Shekel,7.0288347e-06
+1217,same_bank,receiving_currency_Shekel,6.998664e-06
+1218,payment_currency_UK Pound,receiving_currency_Swiss Franc,6.763234e-06
+1219,cross_currency,payment_currency_Yen,6.7572937e-06
+1220,payment_currency_Australian Dollar,receiving_currency_Shekel,6.753895e-06
+1221,payment_currency_Brazil Real,receiving_currency_Australian Dollar,6.7485935e-06
+1222,sender_has_currency_history,payment_format_Reinvestment,6.6282473e-06
+1223,payment_format_Reinvestment,payment_currency_Shekel,6.552096e-06
+1224,payment_currency_Shekel,receiving_currency_Rupee,6.533988e-06
+1225,payment_currency_UK Pound,receiving_currency_Euro,6.3319794e-06
+1226,payment_currency_Yuan,receiving_currency_Saudi Riyal,6.232874e-06
+1227,receiving_currency_Brazil Real,receiving_currency_Shekel,5.9629756e-06
+1228,payment_currency_Euro,receiving_currency_Brazil Real,5.723605e-06
+1229,payment_currency_Rupee,payment_currency_Yen,5.526445e-06
+1230,payment_format_Wire,payment_currency_Mexican Peso,5.5025594e-06
+1231,payment_format_Cheque,payment_format_Wire,5.2845216e-06
+1232,payment_currency_Swiss Franc,receiving_currency_Shekel,5.216234e-06
+1233,payment_currency_Yen,receiving_currency_Saudi Riyal,5.02735e-06
+1234,payment_currency_Saudi Riyal,payment_currency_Yen,4.878429e-06
+1235,payment_format_Wire,payment_currency_Swiss Franc,4.859657e-06
+1236,payment_currency_Bitcoin,receiving_currency_Brazil Real,4.8429265e-06
+1237,payment_currency_Brazil Real,receiving_currency_Yuan,4.7509247e-06
+1238,payment_currency_Brazil Real,payment_currency_Euro,4.727917e-06
+1239,same_account,payment_currency_Ruble,4.6939663e-06
+1240,payment_currency_Brazil Real,payment_currency_Yen,4.666626e-06
+1241,payment_format_Wire,receiving_currency_Rupee,4.5826546e-06
+1242,same_account,payment_currency_Brazil Real,4.4582666e-06
+1243,cross_currency,receiving_currency_Yuan,4.2124857e-06
+1244,payment_format_Credit Card,payment_currency_Shekel,3.9971455e-06
+1245,payment_currency_Mexican Peso,receiving_currency_Yuan,3.701084e-06
+1246,receiver_has_currency_history,receiving_currency_Saudi Riyal,3.6722113e-06
+1247,payment_format_Wire,payment_currency_Euro,3.56741e-06
+1248,payment_format_Reinvestment,payment_currency_Euro,3.560389e-06
+1249,payment_format_Reinvestment,payment_currency_Brazil Real,3.3472566e-06
+1250,payment_format_Reinvestment,receiving_currency_US Dollar,3.3460271e-06
+1251,payment_currency_Yuan,receiving_currency_Brazil Real,3.336852e-06
+1252,payment_currency_Swiss Franc,receiving_currency_Rupee,3.3193114e-06
+1253,payment_currency_Brazil Real,receiving_currency_Saudi Riyal,3.3039873e-06
+1254,payment_format_Wire,payment_currency_Canadian Dollar,3.1780664e-06
+1255,payment_currency_Rupee,receiving_currency_Yuan,3.0040924e-06
+1256,receiving_currency_Mexican Peso,receiving_currency_UK Pound,2.9483897e-06
+1257,payment_format_Reinvestment,receiving_currency_Euro,2.917259e-06
+1258,payment_currency_Swiss Franc,receiving_currency_Yen,2.9055436e-06
+1259,receiving_currency_Australian Dollar,receiving_currency_Yuan,2.8667037e-06
+1260,payment_currency_Euro,receiving_currency_UK Pound,2.718908e-06
+1261,sender_has_history,payment_format_Wire,2.667421e-06
+1262,payment_currency_Shekel,receiving_currency_Yuan,2.4472465e-06
+1263,payment_currency_Canadian Dollar,payment_currency_Yen,2.4378737e-06
+1264,payment_currency_Canadian Dollar,payment_currency_Shekel,2.1211422e-06
+1265,payment_currency_Mexican Peso,receiving_currency_Ruble,2.0647287e-06
+1266,receiving_currency_Rupee,receiving_currency_Saudi Riyal,1.91082e-06
+1267,payment_currency_Mexican Peso,receiving_currency_Yen,1.7884631e-06
+1268,receiver_has_history,payment_currency_Saudi Riyal,1.5462075e-06
+1269,same_account,payment_currency_Yen,1.5194682e-06
+1270,receiver_has_currency_history,receiving_currency_Yen,1.4718385e-06
+1271,same_account,receiving_currency_Ruble,1.4658764e-06
+1272,receiving_currency_Saudi Riyal,receiving_currency_UK Pound,1.3734799e-06
+1273,payment_currency_Brazil Real,payment_currency_Yuan,1.3031702e-06
+1274,payment_format_Reinvestment,payment_currency_Yen,1.2141913e-06
+1275,payment_currency_Australian Dollar,payment_currency_Brazil Real,1.1764638e-06
+1276,payment_format_Wire,receiving_currency_Mexican Peso,1.1427225e-06
+1277,same_bank,payment_format_Wire,1.0716107e-06
+1278,payment_currency_Canadian Dollar,receiving_currency_Rupee,8.7620066e-07
+1279,payment_format_Reinvestment,payment_currency_Mexican Peso,7.393852e-07
+1280,payment_currency_Mexican Peso,payment_currency_UK Pound,5.782874e-07
+1281,receiver_has_currency_history,payment_format_Reinvestment,5.516118e-07
+1282,payment_format_Reinvestment,receiving_currency_Rupee,5.347852e-07
+1283,payment_format_Reinvestment,payment_currency_Rupee,4.6112405e-07
+1284,payment_format_Wire,receiving_currency_Swiss Franc,3.556567e-07
+1285,payment_format_Reinvestment,payment_currency_Australian Dollar,1.6625968e-07
+1286,payment_currency_Brazil Real,receiving_currency_Canadian Dollar,1.603189e-07
+1287,payment_format_Wire,payment_currency_Saudi Riyal,1.5727055e-07
+1288,cross_currency,receiver_has_history,0.0
+1289,payment_currency_Swiss Franc,payment_currency_Yen,0.0
+1290,cross_currency,payment_format_Bitcoin,0.0
+1291,cross_currency,receiver_has_currency_history,0.0
+1292,payment_currency_Swiss Franc,receiving_currency_Brazil Real,0.0
+1293,payment_currency_Swiss Franc,receiving_currency_Bitcoin,0.0
+1294,payment_currency_Swiss Franc,payment_currency_Yuan,0.0
+1295,cross_currency,payment_currency_Bitcoin,0.0
+1296,cross_currency,payment_format_Cash,0.0
+1297,cross_currency,payment_currency_US Dollar,0.0
+1298,cross_currency,receiving_currency_Bitcoin,0.0
+1299,payment_currency_Rupee,receiving_currency_Swiss Franc,0.0
+1300,cross_currency,receiving_currency_Brazil Real,0.0
+1301,payment_currency_Rupee,receiving_currency_Rupee,0.0
+1302,payment_currency_Rupee,receiving_currency_Ruble,0.0
+1303,payment_currency_Rupee,receiving_currency_Mexican Peso,0.0
+1304,payment_currency_Rupee,receiving_currency_Canadian Dollar,0.0
+1305,payment_currency_Rupee,receiving_currency_Brazil Real,0.0
+1306,payment_currency_Rupee,receiving_currency_Bitcoin,0.0
+1307,payment_currency_Rupee,receiving_currency_Australian Dollar,0.0
+1308,cross_currency,receiving_currency_Canadian Dollar,0.0
+1309,payment_currency_Rupee,payment_currency_UK Pound,0.0
+1310,payment_currency_Rupee,payment_currency_Swiss Franc,0.0
+1311,cross_currency,receiving_currency_Euro,0.0
+1312,payment_currency_Rupee,payment_currency_Saudi Riyal,0.0
+1313,cross_currency,receiving_currency_Mexican Peso,0.0
+1314,payment_currency_Ruble,receiving_currency_UK Pound,0.0
+1315,cross_currency,receiving_currency_Australian Dollar,0.0
+1316,cross_currency,payment_currency_UK Pound,0.0
+1317,payment_currency_Shekel,receiving_currency_Shekel,0.0
+1318,cross_currency,payment_currency_Swiss Franc,0.0
+1319,payment_currency_Shekel,receiving_currency_Ruble,0.0
+1320,cross_currency,payment_format_Cheque,0.0
+1321,cross_currency,payment_format_Credit Card,0.0
+1322,payment_currency_Shekel,receiving_currency_Canadian Dollar,0.0
+1323,payment_currency_Shekel,receiving_currency_Brazil Real,0.0
+1324,payment_currency_Shekel,receiving_currency_Bitcoin,0.0
+1325,payment_currency_Shekel,receiving_currency_Australian Dollar,0.0
+1326,cross_currency,payment_format_Wire,0.0
+1327,cross_currency,payment_currency_Australian Dollar,0.0
+1328,payment_currency_Shekel,payment_currency_Swiss Franc,0.0
+1329,cross_currency,payment_currency_Brazil Real,0.0
+1330,cross_currency,payment_currency_Canadian Dollar,0.0
+1331,cross_currency,payment_currency_Mexican Peso,0.0
+1332,payment_currency_Saudi Riyal,receiving_currency_Saudi Riyal,0.0
+1333,cross_currency,payment_currency_Ruble,0.0
+1334,cross_currency,payment_currency_Rupee,0.0
+1335,cross_currency,payment_currency_Shekel,0.0
+1336,same_account,receiving_currency_Yuan,0.0
+1337,payment_currency_Yen,receiving_currency_Australian Dollar,0.0
+1338,payment_currency_Swiss Franc,receiving_currency_Ruble,0.0
+1339,same_bank,payment_currency_Swiss Franc,0.0
+1340,same_bank,receiving_currency_Australian Dollar,0.0
+1341,same_bank,receiving_currency_Bitcoin,0.0
+1342,same_bank,receiving_currency_Brazil Real,0.0
+1343,same_bank,receiving_currency_Mexican Peso,0.0
+1344,receiving_currency_Euro,receiving_currency_Ruble,0.0
+1345,receiving_currency_Euro,receiving_currency_Mexican Peso,0.0
+1346,same_bank,receiving_currency_Rupee,0.0
+1347,same_bank,receiving_currency_Swiss Franc,0.0
+1348,receiving_currency_Canadian Dollar,receiving_currency_Saudi Riyal,0.0
+1349,receiving_currency_Canadian Dollar,receiving_currency_Ruble,0.0
+1350,receiving_currency_Brazil Real,receiving_currency_Yuan,0.0
+1351,receiving_currency_Brazil Real,receiving_currency_Yen,0.0
+1352,receiving_currency_Brazil Real,receiving_currency_US Dollar,0.0
+1353,receiving_currency_Brazil Real,receiving_currency_UK Pound,0.0
+1354,receiving_currency_Brazil Real,receiving_currency_Swiss Franc,0.0
+1355,receiving_currency_Brazil Real,receiving_currency_Saudi Riyal,0.0
+1356,receiving_currency_Brazil Real,receiving_currency_Rupee,0.0
+1357,receiving_currency_Brazil Real,receiving_currency_Ruble,0.0
+1358,same_account,sender_has_history,0.0
+1359,receiving_currency_Brazil Real,receiving_currency_Euro,0.0
+1360,receiving_currency_Bitcoin,receiving_currency_Yuan,0.0
+1361,receiving_currency_Bitcoin,receiving_currency_Yen,0.0
+1362,receiving_currency_Bitcoin,receiving_currency_US Dollar,0.0
+1363,receiving_currency_Bitcoin,receiving_currency_UK Pound,0.0
+1364,receiving_currency_Bitcoin,receiving_currency_Swiss Franc,0.0
+1365,same_bank,payment_currency_Yen,0.0
+1366,receiving_currency_Mexican Peso,receiving_currency_Rupee,0.0
+1367,receiving_currency_Bitcoin,receiving_currency_Saudi Riyal,0.0
+1368,receiving_currency_Mexican Peso,receiving_currency_Shekel,0.0
+1369,log_amount_paid,payment_format_Wire,0.0
+1370,log_amount_paid,receiving_currency_Bitcoin,0.0
+1371,receiving_currency_UK Pound,receiving_currency_Yen,0.0
+1372,log_amount_received,payment_format_Bitcoin,0.0
+1373,log_amount_received,receiving_currency_Bitcoin,0.0
+1374,receiving_currency_Swiss Franc,receiving_currency_US Dollar,0.0
+1375,receiving_currency_Swiss Franc,receiving_currency_UK Pound,0.0
+1376,receiving_currency_Shekel,receiving_currency_Yen,0.0
+1377,same_bank,receiver_has_history,0.0
+1378,same_bank,receiver_has_currency_history,0.0
+1379,receiving_currency_Saudi Riyal,receiving_currency_US Dollar,0.0
+1380,same_bank,payment_format_Reinvestment,0.0
+1381,receiving_currency_Rupee,receiving_currency_Yuan,0.0
+1382,receiving_currency_Rupee,receiving_currency_Swiss Franc,0.0
+1383,receiving_currency_Rupee,receiving_currency_Shekel,0.0
+1384,same_bank,payment_currency_Brazil Real,0.0
+1385,receiving_currency_Ruble,receiving_currency_Yen,0.0
+1386,receiving_currency_Ruble,receiving_currency_US Dollar,0.0
+1387,same_bank,payment_currency_Mexican Peso,0.0
+1388,same_bank,payment_currency_Ruble,0.0
+1389,receiving_currency_Ruble,receiving_currency_Rupee,0.0
+1390,receiving_currency_Mexican Peso,receiving_currency_Yuan,0.0
+1391,receiving_currency_Mexican Peso,receiving_currency_Yen,0.0
+1392,receiving_currency_Mexican Peso,receiving_currency_US Dollar,0.0
+1393,receiving_currency_Mexican Peso,receiving_currency_Swiss Franc,0.0
+1394,receiving_currency_Bitcoin,receiving_currency_Shekel,0.0
+1395,receiving_currency_Bitcoin,receiving_currency_Rupee,0.0
+1396,payment_currency_Swiss Franc,receiving_currency_Swiss Franc,0.0
+1397,payment_currency_Yen,receiving_currency_Canadian Dollar,0.0
+1398,payment_currency_Yen,receiving_currency_Bitcoin,0.0
+1399,payment_currency_Ruble,receiving_currency_Shekel,0.0
+1400,same_account,payment_currency_Swiss Franc,0.0
+1401,same_account,receiving_currency_Australian Dollar,0.0
+1402,same_account,receiving_currency_Bitcoin,0.0
+1403,same_account,receiving_currency_Canadian Dollar,0.0
+1404,payment_currency_US Dollar,receiving_currency_Brazil Real,0.0
+1405,payment_currency_US Dollar,receiving_currency_Bitcoin,0.0
+1406,payment_currency_US Dollar,receiving_currency_Australian Dollar,0.0
+1407,same_account,receiving_currency_Euro,0.0
+1408,payment_currency_UK Pound,receiving_currency_Yuan,0.0
+1409,same_account,receiving_currency_Rupee,0.0
+1410,payment_currency_UK Pound,receiving_currency_UK Pound,0.0
+1411,same_account,receiving_currency_Saudi Riyal,0.0
+1412,same_account,receiving_currency_Shekel,0.0
+1413,payment_currency_UK Pound,receiving_currency_Rupee,0.0
+1414,payment_currency_UK Pound,receiving_currency_Ruble,0.0
+1415,payment_currency_UK Pound,receiving_currency_Mexican Peso,0.0
+1416,same_account,receiving_currency_Swiss Franc,0.0
+1417,payment_currency_UK Pound,receiving_currency_Brazil Real,0.0
+1418,payment_currency_UK Pound,receiving_currency_Bitcoin,0.0
+1419,payment_currency_UK Pound,payment_currency_Yen,0.0
+1420,same_account,receiving_currency_UK Pound,0.0
+1421,payment_currency_Swiss Franc,receiving_currency_US Dollar,0.0
+1422,payment_currency_Swiss Franc,receiving_currency_UK Pound,0.0
+1423,payment_currency_Yen,receiving_currency_Brazil Real,0.0
+1424,payment_currency_Yen,receiving_currency_Euro,0.0
+1425,receiving_currency_Bitcoin,receiving_currency_Ruble,0.0
+1426,same_account,payment_currency_Canadian Dollar,0.0
+1427,receiving_currency_Bitcoin,receiving_currency_Mexican Peso,0.0
+1428,receiving_currency_Bitcoin,receiving_currency_Euro,0.0
+1429,receiving_currency_Bitcoin,receiving_currency_Canadian Dollar,0.0
+1430,receiving_currency_Bitcoin,receiving_currency_Brazil Real,0.0
+1431,receiving_currency_Australian Dollar,receiving_currency_Yen,0.0
+1432,same_account,receiver_has_history,0.0
+1433,same_account,receiver_has_currency_history,0.0
+1434,receiving_currency_Australian Dollar,receiving_currency_Shekel,0.0
+1435,receiving_currency_Australian Dollar,receiving_currency_Rupee,0.0
+1436,same_account,payment_format_Bitcoin,0.0
+1437,receiving_currency_Australian Dollar,receiving_currency_Brazil Real,0.0
+1438,receiving_currency_Australian Dollar,receiving_currency_Bitcoin,0.0
+1439,payment_currency_Yuan,receiving_currency_Yuan,0.0
+1440,same_account,payment_format_Wire,0.0
+1441,payment_currency_Yuan,receiving_currency_UK Pound,0.0
+1442,payment_currency_Yuan,receiving_currency_Swiss Franc,0.0
+1443,same_account,payment_currency_Australian Dollar,0.0
+1444,same_account,payment_currency_Bitcoin,0.0
+1445,payment_currency_Yuan,receiving_currency_Ruble,0.0
+1446,payment_currency_Yuan,receiving_currency_Mexican Peso,0.0
+1447,payment_currency_Yuan,receiving_currency_Bitcoin,0.0
+1448,payment_currency_Yuan,receiving_currency_Australian Dollar,0.0
+1449,payment_currency_Yen,receiving_currency_Yen,0.0
+1450,payment_currency_Yen,receiving_currency_UK Pound,0.0
+1451,payment_currency_Yen,receiving_currency_Swiss Franc,0.0
+1452,payment_currency_Ruble,receiving_currency_Swiss Franc,0.0
+1453,payment_format_Bitcoin,payment_currency_Saudi Riyal,0.0
+1454,payment_currency_Ruble,receiving_currency_Saudi Riyal,0.0
+1455,payment_format_Cheque,receiving_currency_Bitcoin,0.0
+1456,receiver_has_history,payment_currency_Ruble,0.0
+1457,receiver_has_history,payment_currency_Rupee,0.0
+1458,payment_format_Credit Card,receiving_currency_Canadian Dollar,0.0
+1459,receiver_has_history,payment_currency_Shekel,0.0
+1460,receiver_has_history,payment_currency_Swiss Franc,0.0
+1461,receiver_has_history,payment_currency_UK Pound,0.0
+1462,receiver_has_history,payment_currency_US Dollar,0.0
+1463,receiver_has_history,payment_currency_Yen,0.0
+1464,receiver_has_history,payment_currency_Yuan,0.0
+1465,receiver_has_history,receiving_currency_Australian Dollar,0.0
+1466,receiver_has_history,receiving_currency_Bitcoin,0.0
+1467,receiver_has_history,receiving_currency_Brazil Real,0.0
+1468,receiver_has_history,receiving_currency_Canadian Dollar,0.0
+1469,receiver_has_history,receiving_currency_Mexican Peso,0.0
+1470,receiver_has_history,receiving_currency_Ruble,0.0
+1471,payment_format_Credit Card,payment_currency_Brazil Real,0.0
+1472,payment_format_Credit Card,payment_currency_Bitcoin,0.0
+1473,receiver_has_history,receiving_currency_Rupee,0.0
+1474,receiver_has_history,receiving_currency_Saudi Riyal,0.0
+1475,receiver_has_history,receiving_currency_Shekel,0.0
+1476,receiver_has_history,receiving_currency_Swiss Franc,0.0
+1477,receiver_has_history,receiving_currency_UK Pound,0.0
+1478,receiver_has_history,receiving_currency_Yen,0.0
+1479,receiver_has_history,receiving_currency_Yuan,0.0
+1480,sender_has_currency_history,payment_format_Bitcoin,0.0
+1481,sender_has_currency_history,payment_format_Wire,0.0
+1482,sender_has_currency_history,payment_currency_Bitcoin,0.0
+1483,sender_has_currency_history,payment_currency_Ruble,0.0
+1484,sender_has_currency_history,receiving_currency_Bitcoin,0.0
+1485,payment_format_Credit Card,receiving_currency_Rupee,0.0
+1486,receiver_has_history,payment_currency_Mexican Peso,0.0
+1487,receiver_has_history,payment_currency_Euro,0.0
+1488,payment_format_Reinvestment,receiving_currency_Mexican Peso,0.0
+1489,payment_format_Wire,payment_currency_Yuan,0.0
+1490,payment_format_Wire,payment_currency_Yen,0.0
+1491,payment_format_Wire,payment_currency_US Dollar,0.0
+1492,payment_format_Wire,payment_currency_UK Pound,0.0
+1493,payment_format_Wire,payment_currency_Shekel,0.0
+1494,payment_format_Wire,payment_currency_Rupee,0.0
+1495,payment_format_Wire,payment_currency_Ruble,0.0
+1496,payment_format_Wire,payment_currency_Brazil Real,0.0
+1497,payment_format_Wire,payment_currency_Bitcoin,0.0
+1498,payment_format_Wire,payment_currency_Australian Dollar,0.0
+1499,payment_format_Reinvestment,receiving_currency_Yen,0.0
+1500,payment_format_Reinvestment,receiving_currency_Swiss Franc,0.0
+1501,receiver_has_history,payment_format_Cash,0.0
+1502,payment_format_Reinvestment,receiving_currency_Canadian Dollar,0.0
+1503,receiver_has_history,payment_currency_Canadian Dollar,0.0
+1504,payment_format_Reinvestment,receiving_currency_Brazil Real,0.0
+1505,payment_format_Reinvestment,receiving_currency_Bitcoin,0.0
+1506,payment_format_Reinvestment,receiving_currency_Australian Dollar,0.0
+1507,payment_format_Reinvestment,payment_currency_Yuan,0.0
+1508,receiver_has_history,payment_format_Cheque,0.0
+1509,payment_format_Reinvestment,payment_currency_UK Pound,0.0
+1510,payment_format_Reinvestment,payment_currency_Swiss Franc,0.0
+1511,payment_format_Reinvestment,payment_currency_Canadian Dollar,0.0
+1512,receiver_has_history,payment_format_Reinvestment,0.0
+1513,receiver_has_history,payment_format_Wire,0.0
+1514,receiver_has_history,payment_currency_Australian Dollar,0.0
+1515,receiver_has_history,payment_currency_Bitcoin,0.0
+1516,receiver_has_history,payment_currency_Brazil Real,0.0
+1517,sender_has_currency_history,receiving_currency_Brazil Real,0.0
+1518,receiver_has_currency_history,payment_format_Bitcoin,0.0
+1519,cross_currency,receiving_currency_Ruble,0.0
+1520,receiver_has_currency_history,payment_format_Cheque,0.0
+1521,payment_format_Bitcoin,payment_currency_Australian Dollar,0.0
+1522,payment_format_Bitcoin,payment_currency_Bitcoin,0.0
+1523,payment_format_Cash,payment_currency_Brazil Real,0.0
+1524,payment_format_Cash,payment_currency_Bitcoin,0.0
+1525,payment_format_Bitcoin,payment_currency_Canadian Dollar,0.0
+1526,payment_format_Bitcoin,payment_currency_Euro,0.0
+1527,payment_format_Bitcoin,payment_currency_Mexican Peso,0.0
+1528,payment_format_Bitcoin,payment_currency_Ruble,0.0
+1529,payment_format_Bitcoin,payment_currency_Rupee,0.0
+1530,payment_format_Bitcoin,receiving_currency_Yuan,0.0
+1531,payment_format_Bitcoin,receiving_currency_Yen,0.0
+1532,payment_format_Bitcoin,receiving_currency_US Dollar,0.0
+1533,payment_format_Bitcoin,receiving_currency_UK Pound,0.0
+1534,payment_format_Bitcoin,receiving_currency_Swiss Franc,0.0
+1535,payment_format_Bitcoin,receiving_currency_Shekel,0.0
+1536,payment_format_Bitcoin,receiving_currency_Saudi Riyal,0.0
+1537,payment_format_Bitcoin,receiving_currency_Rupee,0.0
+1538,payment_format_Bitcoin,receiving_currency_Ruble,0.0
+1539,payment_format_Bitcoin,receiving_currency_Mexican Peso,0.0
+1540,payment_format_Bitcoin,receiving_currency_Euro,0.0
+1541,payment_format_Bitcoin,receiving_currency_Canadian Dollar,0.0
+1542,payment_format_Bitcoin,receiving_currency_Brazil Real,0.0
+1543,payment_format_Bitcoin,receiving_currency_Bitcoin,0.0
+1544,payment_format_Bitcoin,receiving_currency_Australian Dollar,0.0
+1545,payment_format_Bitcoin,payment_currency_Yuan,0.0
+1546,payment_format_Bitcoin,payment_currency_Yen,0.0
+1547,payment_format_Bitcoin,payment_currency_US Dollar,0.0
+1548,payment_format_Bitcoin,payment_currency_UK Pound,0.0
+1549,payment_format_Bitcoin,payment_currency_Swiss Franc,0.0
+1550,payment_format_Bitcoin,payment_format_Wire,0.0
+1551,payment_format_Bitcoin,payment_format_Reinvestment,0.0
+1552,payment_format_Bitcoin,payment_format_Credit Card,0.0
+1553,payment_format_Cash,receiving_currency_Yen,0.0
+1554,receiver_has_currency_history,payment_format_Credit Card,0.0
+1555,receiver_has_currency_history,payment_format_Wire,0.0
+1556,receiver_has_currency_history,payment_currency_Australian Dollar,0.0
+1557,receiver_has_currency_history,payment_currency_Bitcoin,0.0
+1558,receiver_has_currency_history,payment_currency_Brazil Real,0.0
+1559,receiver_has_currency_history,payment_currency_Canadian Dollar,0.0
+1560,receiver_has_currency_history,payment_currency_Mexican Peso,0.0
+1561,receiver_has_currency_history,payment_currency_Ruble,0.0
+1562,payment_format_Cheque,payment_currency_Canadian Dollar,0.0
+1563,receiver_has_currency_history,payment_currency_Rupee,0.0
+1564,receiver_has_currency_history,payment_currency_Saudi Riyal,0.0
+1565,receiver_has_currency_history,payment_currency_Shekel,0.0
+1566,payment_format_Cash,receiving_currency_Yuan,0.0
+1567,receiver_has_currency_history,payment_currency_Yuan,0.0
+1568,payment_format_Bitcoin,payment_format_Cheque,0.0
+1569,payment_format_Cash,receiving_currency_UK Pound,0.0
+1570,receiver_has_currency_history,receiving_currency_Australian Dollar,0.0
+1571,receiver_has_currency_history,receiving_currency_Bitcoin,0.0
+1572,receiver_has_currency_history,receiving_currency_Brazil Real,0.0
+1573,receiver_has_currency_history,receiving_currency_Mexican Peso,0.0
+1574,receiver_has_currency_history,receiving_currency_Ruble,0.0
+1575,receiver_has_currency_history,receiving_currency_Rupee,0.0
+1576,payment_format_Cash,receiving_currency_Brazil Real,0.0
+1577,payment_format_Cash,receiving_currency_Bitcoin,0.0
+1578,receiver_has_currency_history,receiving_currency_Swiss Franc,0.0
+1579,payment_format_Cash,payment_currency_Yuan,0.0
+1580,receiver_has_currency_history,receiving_currency_Yuan,0.0
+1581,payment_format_Bitcoin,payment_format_Cash,0.0
+1582,payment_format_Wire,receiving_currency_Australian Dollar,0.0
+1583,payment_format_Wire,receiving_currency_Bitcoin,0.0
+1584,payment_format_Wire,receiving_currency_Brazil Real,0.0
+1585,payment_format_Wire,receiving_currency_Euro,0.0
+1586,payment_format_Bitcoin,payment_currency_Shekel,0.0
+1587,payment_currency_Euro,receiving_currency_Mexican Peso,0.0
+1588,receiver_historical_count,receiver_has_history,0.0
+1589,payment_currency_Euro,receiving_currency_Bitcoin,0.0
+1590,receiver_historical_count,payment_format_Bitcoin,0.0
+1591,receiver_log_avg_amount,receiving_currency_Bitcoin,0.0
+1592,receiver_log_recency,receiver_has_history,0.0
+1593,receiver_log_recency,payment_format_Bitcoin,0.0
+1594,sender_has_history,receiver_has_history,0.0
+1595,sender_has_history,receiver_has_currency_history,0.0
+1596,sender_has_history,payment_format_Bitcoin,0.0
+1597,payment_currency_Euro,payment_currency_Ruble,0.0
+1598,sender_has_history,payment_format_Cash,0.0
+1599,payment_currency_Canadian Dollar,receiving_currency_Yuan,0.0
+1600,sender_has_history,payment_format_Credit Card,0.0
+1601,sender_has_history,payment_format_Reinvestment,0.0
+1602,sender_has_history,payment_currency_Bitcoin,0.0
+1603,payment_currency_Canadian Dollar,receiving_currency_Saudi Riyal,0.0
+1604,sender_has_history,payment_currency_Brazil Real,0.0
+1605,sender_has_history,payment_currency_Canadian Dollar,0.0
+1606,sender_has_history,payment_currency_Euro,0.0
+1607,payment_currency_Canadian Dollar,receiving_currency_Canadian Dollar,0.0
+1608,payment_currency_Canadian Dollar,receiving_currency_Brazil Real,0.0
+1609,payment_currency_Canadian Dollar,receiving_currency_Bitcoin,0.0
+1610,payment_currency_Canadian Dollar,receiving_currency_Australian Dollar,0.0
+1611,sender_has_history,payment_currency_Mexican Peso,0.0
+1612,sender_has_history,payment_currency_Ruble,0.0
+1613,payment_currency_Canadian Dollar,payment_currency_Swiss Franc,0.0
+1614,sender_has_history,payment_currency_Saudi Riyal,0.0
+1615,receiver_count_1h,receiver_has_history,0.0
+1616,sender_log_recency,sender_has_history,0.0
+1617,sender_log_avg_amount,payment_format_Bitcoin,0.0
+1618,cross_currency,receiving_currency_Yen,0.0
+1619,payment_currency_Ruble,receiving_currency_Ruble,0.0
+1620,payment_currency_Ruble,receiving_currency_Mexican Peso,0.0
+1621,payment_currency_Ruble,receiving_currency_Canadian Dollar,0.0
+1622,payment_currency_Ruble,receiving_currency_Brazil Real,0.0
+1623,payment_currency_Ruble,receiving_currency_Bitcoin,0.0
+1624,payment_currency_Ruble,receiving_currency_Australian Dollar,0.0
+1625,cross_currency,receiving_currency_Rupee,0.0
+1626,payment_currency_Ruble,payment_currency_US Dollar,0.0
+1627,cross_currency,receiving_currency_Shekel,0.0
+1628,cross_currency,receiving_currency_Swiss Franc,0.0
+1629,cross_currency,receiving_currency_UK Pound,0.0
+1630,payment_currency_Ruble,payment_currency_Saudi Riyal,0.0
+1631,payment_currency_Mexican Peso,receiving_currency_UK Pound,0.0
+1632,payment_currency_Mexican Peso,receiving_currency_Shekel,0.0
+1633,sender_historical_count,receiving_currency_Bitcoin,0.0
+1634,payment_currency_Mexican Peso,receiving_currency_Rupee,0.0
+1635,payment_currency_Mexican Peso,receiving_currency_Mexican Peso,0.0
+1636,payment_currency_Mexican Peso,receiving_currency_Canadian Dollar,0.0
+1637,payment_currency_Mexican Peso,receiving_currency_Brazil Real,0.0
+1638,payment_currency_Mexican Peso,receiving_currency_Bitcoin,0.0
+1639,sender_count_24h,payment_format_Bitcoin,0.0
+1640,payment_currency_Mexican Peso,payment_currency_Swiss Franc,0.0
+1641,sender_count_24h,payment_format_Wire,0.0
+1642,payment_currency_Mexican Peso,payment_currency_Saudi Riyal,0.0
+1643,payment_currency_Mexican Peso,payment_currency_Rupee,0.0
+1644,payment_currency_Mexican Peso,payment_currency_Ruble,0.0
+1645,sender_count_24h,payment_currency_Bitcoin,0.0
+1646,sender_historical_count,sender_has_history,0.0
+1647,payment_currency_Canadian Dollar,payment_currency_Rupee,0.0
+1648,payment_currency_Canadian Dollar,payment_currency_Ruble,0.0
+1649,sender_has_history,payment_currency_Shekel,0.0
+1650,payment_currency_Australian Dollar,receiving_currency_Bitcoin,0.0
+1651,payment_currency_Bitcoin,payment_currency_Ruble,0.0
+1652,payment_currency_Bitcoin,payment_currency_Mexican Peso,0.0
+1653,sender_has_history,receiving_currency_Canadian Dollar,0.0
+1654,sender_has_history,receiving_currency_Shekel,0.0
+1655,payment_currency_Australian Dollar,receiving_currency_Yuan,0.0
+1656,payment_currency_Australian Dollar,receiving_currency_US Dollar,0.0
+1657,payment_currency_Australian Dollar,receiving_currency_UK Pound,0.0
+1658,sender_has_history,receiving_currency_US Dollar,0.0
+1659,payment_currency_Australian Dollar,receiving_currency_Saudi Riyal,0.0
+1660,payment_currency_Australian Dollar,receiving_currency_Rupee,0.0
+1661,payment_currency_Australian Dollar,receiving_currency_Ruble,0.0
+1662,payment_currency_Australian Dollar,receiving_currency_Euro,0.0
+1663,payment_currency_Australian Dollar,receiving_currency_Brazil Real,0.0
+1664,payment_currency_Australian Dollar,receiving_currency_Australian Dollar,0.0
+1665,payment_currency_Bitcoin,payment_currency_Shekel,0.0
+1666,sender_has_history,receiving_currency_Yen,0.0
+1667,payment_currency_Australian Dollar,payment_currency_Yen,0.0
+1668,payment_currency_Australian Dollar,payment_currency_US Dollar,0.0
+1669,payment_currency_Australian Dollar,payment_currency_Swiss Franc,0.0
+1670,payment_currency_Australian Dollar,payment_currency_Ruble,0.0
+1671,receiver_has_history,receiver_has_currency_history,0.0
+1672,payment_currency_Australian Dollar,payment_currency_Euro,0.0
+1673,payment_currency_Australian Dollar,payment_currency_Bitcoin,0.0
+1674,payment_format_Wire,receiving_currency_Yen,0.0
+1675,payment_format_Wire,receiving_currency_US Dollar,0.0
+1676,receiver_has_history,payment_format_Bitcoin,0.0
+1677,payment_format_Wire,receiving_currency_Shekel,0.0
+1678,payment_format_Wire,receiving_currency_Saudi Riyal,0.0
+1679,payment_currency_Bitcoin,payment_currency_Rupee,0.0
+1680,payment_currency_Bitcoin,payment_currency_Swiss Franc,0.0
+1681,sender_has_history,payment_currency_US Dollar,0.0
+1682,payment_currency_Bitcoin,receiving_currency_Yen,0.0
+1683,payment_currency_Brazil Real,receiving_currency_UK Pound,0.0
+1684,payment_currency_Brazil Real,receiving_currency_Swiss Franc,0.0
+1685,payment_currency_Brazil Real,receiving_currency_Shekel,0.0
+1686,payment_currency_Brazil Real,receiving_currency_Ruble,0.0
+1687,payment_currency_Brazil Real,receiving_currency_Brazil Real,0.0
+1688,sender_has_history,receiving_currency_Bitcoin,0.0
+1689,payment_currency_Brazil Real,payment_currency_US Dollar,0.0
+1690,payment_currency_Brazil Real,payment_currency_UK Pound,0.0
+1691,payment_currency_Brazil Real,payment_currency_Swiss Franc,0.0
+1692,payment_currency_Brazil Real,payment_currency_Rupee,0.0
+1693,payment_currency_Brazil Real,payment_currency_Ruble,0.0
+1694,payment_currency_Brazil Real,payment_currency_Mexican Peso,0.0
+1695,payment_currency_Bitcoin,receiving_currency_Yuan,0.0
+1696,payment_currency_Bitcoin,receiving_currency_US Dollar,0.0
+1697,payment_currency_Bitcoin,payment_currency_UK Pound,0.0
+1698,payment_currency_Bitcoin,receiving_currency_UK Pound,0.0
+1699,payment_currency_Bitcoin,receiving_currency_Swiss Franc,0.0
+1700,payment_currency_Bitcoin,receiving_currency_Shekel,0.0
+1701,payment_currency_Bitcoin,receiving_currency_Saudi Riyal,0.0
+1702,payment_currency_Bitcoin,receiving_currency_Rupee,0.0
+1703,payment_currency_Bitcoin,receiving_currency_Ruble,0.0
+1704,payment_currency_Bitcoin,receiving_currency_Mexican Peso,0.0
+1705,payment_currency_Bitcoin,receiving_currency_Euro,0.0
+1706,payment_currency_Bitcoin,receiving_currency_Canadian Dollar,0.0
+1707,payment_currency_Bitcoin,receiving_currency_Bitcoin,0.0
+1708,payment_currency_Bitcoin,receiving_currency_Australian Dollar,0.0
+1709,payment_currency_Bitcoin,payment_currency_Yuan,0.0
+1710,payment_currency_Bitcoin,payment_currency_Yen,0.0
+1711,previous_counterparty_count,payment_format_Bitcoin,0.0
