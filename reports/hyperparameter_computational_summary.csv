@@ -1,0 +1,4 @@
+model,completed_trials,average_trial_seconds,total_trial_seconds
+Logistic Regression,20,0.7598580956459046,15.19716191291809
+Random Forest,30,23.453708140055337,703.6112442016602
+XGBoost,40,4.548660391569138,181.9464156627655
