@@ -1,7 +1,6 @@
 name: aml-detection
 
 channels:
-  - conda-forge
   - defaults
 
 dependencies:
@@ -15,3 +14,9 @@ dependencies:
   - jupyterlab
   - ipykernel
   - pytest
+  - pip
+  - pip:
+      - scikit-learn
+      - xgboost
+      - shap
+      - joblib
