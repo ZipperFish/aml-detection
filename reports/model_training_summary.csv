@@ -1,0 +1,7 @@
+experiment,model,predictors,training_time_seconds
+Baseline,Logistic Regression,10,0.94
+Baseline,Random Forest,10,5.95
+Baseline,XGBoost,10,1.11
+Enhanced,Logistic Regression,25,0.94
+Enhanced,Random Forest,25,4.68
+Enhanced,XGBoost,25,1.76
