@@ -1,0 +1,356 @@
+---
+title: "Enhancing Anti-Money Laundering Detection Using Machine Learning and Historical Account-Level Behavioral Features"
+author: "Nana Frimpong"
+subtitle: "DATA 698 — Master's Research Project | CUNY School of Professional Studies"
+date: "2026-12-20"
+format:
+  docx:
+    reference-doc: reference.docx
+    toc: true
+    toc-depth: 1
+    number-sections: true
+    fig-width: 6
+  pdf:
+    documentclass: article
+    mainfont: "Times New Roman"
+    fontsize: 12pt
+    geometry: margin=1in
+    linestretch: 2
+    toc: true
+    toc-depth: 1
+    number-sections: true
+    colorlinks: true
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+bibliography: references_final.bib
+csl: ieee.csl
+link-citations: true
+execute:
+  enabled: false
+---
+
+# Abstract {.unnumbered}
+Conventional AML surveillance may not utilize information relating to accounts’ past. Here we assess whether incorporating such information can enhance supervised machine learning models to recognize artificially created money-laundering events. We analyze a dataset provided by IBM (HI-Small) comprising 5,078,345 transactions – of which 5,177 are labelled as money-laundering (0.102%). Three models were assessed using both a base-ten and extended fifteen feature set which also incorporated past information. To manage data class imbalance and avoid information leakage, majority resampling was applied during model training and class weights used. As well as improving model performance (both AP and F1) across all three models during initial testing, incorporation of past information proved particularly beneficial for enhanced XGBoost which recognized 369 out of 956 positive transactions (with 165 false-positives). Compared to optimized transaction-only XGBoost this equates to 139.6% more recognized positives and 84.7% less false-positives. Past information explained 63.2% of total mean absolute SHAP values. However, 61.4% of positive transactions were not recognized by our favored model and advantages associated with past information were not realized to the same extent in a subsequent period where there was significant change in data distributions. Overall, we demonstrate that past account information can be effectively utilized to recognize money-laundering within an artificial environment. Crucially, separate model validation is recommended.
+
+
+**Keywords:** Anti-money laundering, machine learning, historical behavioral features, class imbalance, chronological validation, XGBoost, SHAP.
+
+# Introduction
+
+Banks detect transactions that may require further examination to determine whether money-laundering is occurring. Specific rules (for example, relating to transaction amounts and number) are typically used to generate such alerts. However, managing and prioritizing these rules can prove challenging and too many alerts may cause banks to spend considerable resources analyzing them [@jullum2020]. Furthermore, Project Aurora demonstrates how machine learning, graph and joint analyses can also be used to enhance traditional methods for detecting suspicious transactions [@bis2023].
+
+An individual transaction can provide limited information about an account. Additional information such as how often transactions occur, when they occur and the values of previous transactions as well as previous interactions with other parties – may be relevant. To utilize these data, care must be taken to avoid introducing information from outside the relevant time period. As high quality labelled financial data to identify money-laundering is limited, we use a simulated data set in our analysis [@altman2023].
+
+
+## Research question and objectives
+**Does incorporating historical account-level behavioral features improve machine learning detection of simulated money laundering transactions compared with models based exclusively on individual transaction characteristics?**
+
+This work compares three models – Logistic Regression, Random Forest and XGBoost – using both a base set of 10 transactional variables and a further 15 variables representing past user interactions. It assesses each model’s ability to recognize ‘minority’ events and generate false positive signals. Hyperparameters are optimized and models are tested for robustness to changes in data over time. Further, SHAP is used to provide model interpretability. We hypothesize that adding past information will enhance model predictions (especially average precision) during key time based testing.
+
+Rather than proposing a novel model for classifying events, or showing that a new model outperforms an existing model used by a bank to detect suspicious activity, this work provides a replicable analysis of popular models.
+
+
+# Literature Review
+
+## Traditional monitoring and supervised learning
+
+Jullum et al. analyzed supervised approaches to help identify important transactions at a Norwegian bank [@jullum2020]. They identified that ignoring common transactions and unreported (investigated) transactions may affect model performance emphasizing both the value of transaction history and appropriate data for model training. Rather than predicting if money laundering has taken place, their model predicts whether transactions should be reported. As mentioned above, in this work we use labelled synthetic data to identify instances of money laundering and so cannot directly compare with Jullum et al.’s approach.
+
+Project Aurora analyzed cross organization and international AML activities using synthetic payments data, machine learning and privacy tools. Here we consider links between entities as well as transactions. In this work, however, we utilize a subset of past entity links within a standard transaction based approach.
+
+## Historical behavior and temporal information
+
+Previous work has shown that models utilize information provided to predict outcomes. For example, Jullum et al. analyzed past sender and receiver behavior [@jullum2020] and Jensen et al. utilized aggregate transaction information within a synthetic asset modelling framework (SynthAML) [@jensen2023synthetic]. As such, previous work encourages converting user data into features to inform models and not solely analyzing transactional information.
+
+Weber et al. evaluated both Logistic Regression and Random Forest as well as graph models to recognize illegal Bitcoin transactions and showed the importance of financial information along with good Random Forest results [@weber2019]. Cardoso et al. created LaundroGraph to encode both users and transactions using self supervised graph methods [@cardoso2022]. Again, their task was not to recognize money laundering transactions but to predict connections between entities. Similarly, Shadrooh and Nørvåg illustrated the importance of time sequences and financial information for recognizing smurfing patterns using graph methods [@shadrooh2024]. Here, we make use of tabularized historical information – avoiding graph neural networks.
+
+## Synthetic data, class imbalance, and explainability
+
+Two key issues for AML work are access to and understanding of data – both recognized by Jensen and Iosifidis [@jensen2023fighting]. Both AMLworld and SynthAML provide synthetically generated financial data annotated with information about money laundering [@altman2023; @jensen2023synthetic]. However, neither can assess how well models perform in practice.
+
+Good accuracy and/or ROC-AUC can occur alongside poor detection performance when the positive class is underrepresented. As noted by Saito and Rehmsmeier, precision-recall plots are valuable for analyzing such situations [@saito2015]. Here we examine average precision, precision, recall and F1 as well as ROC-AUC and number of alerts.
+
+Lundberg and Lee developed a method (SHAP) to determine how features contribute to model predictions compared to a base model prediction [@lundberg2017]. However, SHAP does not determine whether, and why, a particular customer has engaged in criminal activity – merely analyzing which information has been used by a model to make predictions.
+
+This work addresses the lack of understanding around the extent to which a small collection of past account related variables can inform predictions using standard supervised models. A unified approach is taken to assess models based on underrepresented class information, number of alerts and both optimization and interpretability.
+
+# Data and Exploratory Analysis
+
+## Data source and quality
+
+The HI-Small subset of the IBM synthetic AML dataset [@altman2023] includes transaction, account, and laundering pattern files. Each observation represents a transaction, and the binary target, `is_laundering`, distinguishes simulated laundering from non-laundering activity. Transaction fields describe timestamps, sending and receiving banks and accounts, amounts, currencies, and payment format. The account file links accounts to entities. Pattern labels and attempt membership are used descriptively, not as predictors.
+
+| Dataset characteristic | Value |
+|:--|--:|
+| Transactions | 5,078,345 |
+| Simulated laundering transactions | 5,177 |
+| Non-laundering transactions | 5,073,168 |
+| Positive-class prevalence | 0.101943% |
+| Unique bank-account pairs | 518,581 |
+| Unique account numbers | 518,573 |
+| Unique entities | 166,207 |
+| Unique banks | 30,470 |
+| Observation period | September 1–18, 2022 |
+
+: Dataset summary. Source: author's inspection of IBM HI-Small. {#tbl-dataset}
+
+No data gaps were found in either transaction or account data. Nine additional duplicate records were kept as there is no way to recognize which (if any) of these are incorrect – there may be separate transactions with the same details. Accounts were recognized using both bank and account information and both senders and receivers corresponded with those in the account data  without adding further transactions. A new transaction identifier was created for each transaction.
+
+Duck DB analyzed the original data and produced combined transaction and account information which was then saved in Parquet format. The total data size was reduced from ~486MiB to 121MiB. SQL was used to perform analysis to construct ‘features’ from millions of data items.
+
+## Class distribution and payment formats
+
+For every 981 transactions, one is labelled as positive. Using a permanently negative labelling scheme would result in 99.898% correct predictions and zero positive identifications. Of a total of 600,797 transactions, 4,483 (86.6%) were labelled as positive just 11.8% of all transactions. Both Wire and Reinvestment transactions were unlabeled. As indicated, these labels may assist in analyzing transactions but do not provide an assessment of the risk associated with different ways of making payments.
+
+![Laundering rates by payment format in the synthetic HI-Small dataset.](../reports/figures/eda/payment_format_laundering_rates.png){#fig-payment width=85% fig-align="center"}
+
+The pattern file identifies 370 simulated attempts: Cycle (54), Gather-Scatter (51), Bipartite (49), Fan-Out (48), Scatter-Gather (44), Stack (43), Random (41), and Fan-In (40). These are attempt counts rather than individual laundering transactions. Performance was not estimated separately by typology.
+
+## Temporal distribution
+
+During September 1–10, the dataset contains 5,077,237 transactions and 4,522 positives (0.0891%). September 11–18 contains just 1,108 transactions and 655 positives (59.1155%). The cause of this abrupt shift is unknown; the later period was therefore separated for exploratory evaluation.
+
+![Daily transaction volumes and laundering prevalence highlighting the change after September 10.](../reports/figures/eda/temporal_distribution_shift.png){#fig-temporal width=95% fig-align="center"}
+
+The final period is not evidence of a change in real world money laundering prevalence.
+
+# Research Methodology
+
+## Experimental framework and historical feature engineering
+
+Each algorithm was trained on the same observations using two nested configurations. The baseline includes seven numerical or binary features: log-transformed paid and received amounts, transaction hour, day of week, same bank, same account, and cross-currency indicators. Amounts are transformed using $\log(1+|x|)$. The three categorical features are payment format, payment currency, and receiving currency.
+
+The enhanced model adds fifteen historical features derived from transactions recorded strictly before the current timestamp. Sending and receiving histories are constructed separately using bank account keys; monetary averages use prior amounts in the relevant currency rather than combining denominations.
+
+| Historical predictor family | Definition | Count |
+|:--|:--|--:|
+| Transaction frequency | Prior outgoing and incoming counts over 1 hour, 24 hours, and cumulative history | 6 |
+| Historical amount | Log-transformed prior mean amount in the corresponding currency, separately for sender and receiver | 2 |
+| Transaction recency | Log-transformed minutes since last prior outgoing or incoming transaction | 2 |
+| History availability | Indicators of any history and same-currency history, separately for sender and receiver | 4 |
+| Counterparty history | Count of strictly earlier transactions for the directed sender-receiver account pair | 1 |
+| **Total** | | **15** |
+
+: Historical behavioral feature definitions. {#tbl-features}
+
+Let $t_i$ denote the timestamp of the current transaction and $a_i$ its sending bank account pair. For a window length $w$, the historical sender count is
+
+$$
+N^{\mathrm{send}}_{i,w}
+= \sum_j \mathbf{1}\{a_j=a_i,\ t_i-w\le t_j<t_i\}.
+$$
+
+
+Counts accumulate all previous transactions. Recent identifies the time (in minutes) since the most recent previous transaction. A specific counter party count identifies how many times a particular counter party pair have interacted. Where historical information on either average and/or recent is not available then a zero value is used. Appropriate flags indicate where no historical information exists and where low values do exist.
+
+## Chronological partitions and leakage prevention
+
+Neither the current nor any other transactions with the same time stamp were included in time windows. Neither transaction, entity nor account identifiers were used and neither target nor attempt was used. Features were produced prior to selecting samples to retain full past information. Past information (from both validation and testing) may be used to inform later features without using associated target/attempt information. Pre-processing, model and cut-off values were not re calculated using test data.
+
+| Partition | Dates (2022) | Transactions | Laundering | Rate |
+|:--|:--|--:|--:|--:|
+| Training | Sep. 1–6 | 3,248,921 | 2,530 | 0.0779% |
+| Validation | Sep. 7–8 | 965,524 | 1,036 | 0.1073% |
+| Primary test | Sep. 9–10 | 862,792 | 956 | 0.1108% |
+| Shift test | Sep. 11–18 | 1,108 | 655 | 59.1155% |
+
+: Chronological partitions before training-only sampling. {#tbl-splits}
+
+Training fitted the models; validation selected decision thresholds and later hyperparameters. The primary and shift test periods retained their natural class distributions.
+
+
+## Training sampling, preprocessing, and models
+
+
+Both 2,530 positive and a subset of 253,000 negative examples were used to produce 255,530 training examples (100:1 ratio). Both Logistic Regression and Random Forest assigned weights of 0.505 and 50.5 to negative and positive examples respectively. XGBoost assigned a relative weight of 100 to positive examples. As noted above, model outputs should not be taken as representing true probabilities due to differences in both training and testing data.
+
+Categorical variables were one hot encoded (with an ‘unknown’ category) and numerical variables were standardized for use with Logistic Regression. As mentioned, data pre-processing was performed using only training examples. Both basic and improved models produced 44 and 59 variables respectively. For the basic model a sparse matrix was produced and for the improved model a dense matrix.
+
+Estimates a linear function relating input variables to log-odds. Both Random Forest (an ensemble of randomly generated trees – @breiman2001) and XGBoost (serially boosted trees – @chen2016) are capable of modelling non-linear and interactive relationships. Six different models were constructed. For Logistic Regression, L2-regularisation was used and a maximum of 1000 iterations were allowed. Random Forest comprised 100 trees with a maximum tree depth of 15 and minimum node split and terminal node size of 10 and 5 respectively. For XGBoost, 200 trees were built with a maximum depth of 6 and learning rate of 0.1. Within each model type, original parameter values were used for both variable sets and the same training data was used for all models.
+
+## Evaluation and threshold selection
+
+The primary ranking metric is average precision (AP), which summarizes precision across increases in recall:
+
+$$
+\mathrm{AP}=\sum_k(R_k-R_{k-1})P_k.
+$$
+
+Here $P_k$ and $R_k$ are precision and recall at the corresponding score threshold, ordered in increasing recall. AP is distinct from trapezoidal integration of the precision-recall curve. An uninformative ranking has expected AP close to positive-class prevalence.
+
+For true positives (TP), false positives (FP), false negatives (FN), and true negatives (TN),
+
+$$
+\mathrm{Precision}=\frac{TP}{TP+FP},\quad
+\mathrm{Recall}=\frac{TP}{TP+FN},
+$$
+
+$$
+F_1=\frac{2\,\mathrm{Precision}\,\mathrm{Recall}}
+{\mathrm{Precision}+\mathrm{Recall}}.
+$$
+
+Precision measures the share of alerts corresponding to positive labels, recall measures the share of positive transactions detected, and F1 summarizes their balance. ROC-AUC is also reported. The false-positive rate is $FP/(FP+TN)$ and alert rate is $(TP+FP)/N$.
+
+For each model, the threshold maximizing positive-class F1 on the full validation set was selected and frozen before test evaluation. AP and ROC-AUC were computed using continuous scores. This separates ranking quality from performance at a particular classification threshold.
+
+## Exploratory hyperparameter optimization
+
+Ten, fifteen and twenty models were explored for Logistic Regression, Random Forest and XGBoost respectively – making 90 models in total. A thorough investigation was undertaken for the small number of Logistic Regression models. For the tree models, models were sampled using a repeatable randomized approach. All models were trained and validated using the original training data and full validation period. As previously, the original modelling process was used as a baseline. For each modelling method and feature combination, the model achieving best AP on validation was identified and then a further validation based F1 cut-off was chosen.
+
+As mentioned above, original test performance has already been analyzed. Optimized test performance should therefore not be used to confirm model performance – an additional (unmanipulated) hold out sample is required for this purpose.
+
+# Experimental Results
+
+## Original models: primary test performance
+
+The original experiments address the research question before additional tuning. Both feature configurations were evaluated against 862,792 primary test transactions, including 956 positives.
+
+| Model | Features | Precision | Recall | F1 | AP | ROC-AUC |
+|:--|:--|--:|--:|--:|--:|--:|
+| Logistic Regression | Baseline | 0.0182 | 0.3525 | 0.0346 | 0.0144 | 0.9100 |
+| Logistic Regression | Enhanced | 0.0471 | 0.2542 | 0.0794 | 0.0282 | 0.9540 |
+| Random Forest | Baseline | 0.2023 | 0.1088 | 0.1415 | 0.0640 | 0.9199 |
+| Random Forest | Enhanced | 0.6637 | 0.2354 | 0.3475 | 0.3493 | 0.9757 |
+| XGBoost | Baseline | 0.0992 | 0.1747 | 0.1265 | 0.0494 | 0.9171 |
+| XGBoost | Enhanced | 0.5878 | 0.3431 | 0.4333 | 0.4127 | 0.9695 |
+
+: Original model results on the primary test period. {#tbl-original}
+
+Historical predictors increased AP and F1 for every algorithm. Relative AP gains were 96.0% for Logistic Regression, 445.8% for Random Forest, and 736.1% for XGBoost. Enhanced Logistic Regression improved precision but reduced recall. Enhanced Random Forest achieved the highest precision and ROC-AUC, while enhanced XGBoost achieved the highest AP and F1.
+
+Original enhanced XGBoost detected 328 positives with 230 false positives, versus 167 detections and 1,517 false positives for its transaction only counterpart. These results support the hypothesis within the primary test environment and demonstrate potential value for both detection and alert quality.
+
+## Impact of hyperparameter optimization
+
+All six selected configurations improved validation AP relative to their original references. Enhanced XGBoost increased from 0.4531 to 0.4915, the highest optimized validation AP. The 90 trial search required approximately 15 minutes. Selected enhanced XGBoost settings were 300 trees, maximum depth 8, learning rate 0.2, subsample 1.0, column subsample 0.6, L1 regularization 0.1, L2 regularization 1.0, and positive weight 100.
+
+| Model | Features | Precision | Recall | F1 | AP | ROC-AUC |
+|:--|:--|--:|--:|--:|--:|--:|
+| Logistic Regression | Baseline | 0.0158 | 0.2626 | 0.0299 | 0.0146 | 0.9103 |
+| Logistic Regression | Enhanced | 0.0567 | 0.2793 | 0.0942 | 0.0347 | 0.9534 |
+| Random Forest | Baseline | 0.1453 | 0.1360 | 0.1405 | 0.0669 | 0.9198 |
+| Random Forest | Enhanced | 0.7247 | 0.3002 | 0.4246 | 0.4283 | 0.9733 |
+| XGBoost | Baseline | 0.1252 | 0.1611 | 0.1409 | 0.0583 | 0.9139 |
+| XGBoost | Enhanced | 0.6910 | 0.3860 | 0.4953 | 0.4756 | 0.9643 |
+
+: Optimized model results on the primary test period. {#tbl-optimized}
+
+All optimized configurations improved primary test AP relative to their original equivalents, although the F1 of baseline Logistic Regression and Random Forest declined slightly. Enhanced XGBoost reached the highest primary test AP (0.4756) and F1 (0.4953), improving on the original enhanced model by 15.24% and 14.31%, respectively. Comparing optimized models with and without behavioral information, AP improved by 138.1% for Logistic Regression, 540.1% for Random Forest, and 715.9% for XGBoost.
+
+![Precision-recall curves for optimized baseline and enhanced configurations on the primary test period.](../reports/figures/optimized_precision_recall_curves.png){#fig-pr width=95% fig-align="center"}
+
+Enhanced Random Forest had higher precision (72.47%) and ROC-AUC (0.9733), illustrating the trade off between alert quality and detection coverage. Enhanced XGBoost was selected for SHAP because it had the highest validation AP and strongest primary test AP and F1.
+
+## Operational performance and alert workload
+
+Operational results translate performance metrics into counts of transactions that would be flagged for investigation at the selected thresholds.
+
+| Model | Features | TP | FN | FP | Alerts |
+|:--|:--|--:|--:|--:|--:|
+| Logistic Regression | Baseline | 251 | 705 | 15,588 | 15,839 |
+| Logistic Regression | Enhanced | 267 | 689 | 4,443 | 4,710 |
+| Random Forest | Baseline | 130 | 826 | 765 | 895 |
+| Random Forest | Enhanced | 287 | 669 | 109 | 396 |
+| XGBoost | Baseline | 154 | 802 | 1,076 | 1,230 |
+| XGBoost | Enhanced | 369 | 587 | 165 | 534 |
+
+: Alert counts for optimized models in the primary test period. {#tbl-alerts}
+
+Optimized enhanced XGBoost detected 215 additional positives while generating 696 fewer alerts than optimized transaction only XGBoost. True positives increased by 139.6%, false positives fell by 84.7%, and total alerts fell by 56.6%. Compared with the original enhanced model, tuning increased detections from 328 to 369 and reduced false positives from 230 to 165.
+
+At the frozen threshold of 0.991157, the optimized enhanced model's alert rate was 0.0619% and false-positive rate was 0.0191%. Nonetheless, it missed 587 of 956 positives, detecting only 38.60%. Enhanced Random Forest generated just 396 alerts but detected 82 fewer positives than enhanced XGBoost. These results illustrate the balance between investigative workload and detection coverage; they do not establish actual staffing costs or regulatory effectiveness.
+
+## Exploratory distribution-shift evaluation
+
+The final eight days contain a much higher proportion of positives and far fewer transactions than the primary period. Results obtained using the same optimized models and frozen thresholds are summarized below.
+
+| Model | Features | AP | F1 | Recall | ROC-AUC |
+|:--|:--|--:|--:|--:|--:|
+| Logistic Regression | Baseline | 0.9544 | 0.8698 | 0.7954 | 0.9649 |
+| Logistic Regression | Enhanced | 0.9062 | 0.6832 | 0.5466 | 0.9274 |
+| Random Forest | Baseline | 0.9737 | 0.6112 | 0.4427 | 0.9767 |
+| Random Forest | Enhanced | 0.9371 | 0.6815 | 0.5374 | 0.9459 |
+| XGBoost | Baseline | 0.9667 | 0.5791 | 0.4107 | 0.9752 |
+| XGBoost | Enhanced | 0.9453 | 0.7792 | 0.6763 | 0.9445 |
+
+: Optimized model performance in the exploratory distribution-shift period. {#tbl-shift}
+
+Historical predictors did not improve AP or ROC-AUC for any algorithm in the shift period. Enhanced Random Forest and XGBoost improved recall and F1, whereas enhanced Logistic Regression deteriorated on both. Baseline Logistic Regression achieved the highest F1 overall in this period.
+
+AP values are not directly comparable with the primary test because prevalence increased from 0.1108% to 59.1155%; the shift period also contains only 453 negatives. The relative benefits of behavioral information thus depend on the evaluated distribution.
+
+# Model Interpretability
+
+## SHAP methodology
+
+The selected enhanced XGBoost pipeline has 25 original predictors and 59 encoded features. SHAP TreeExplainer was applied to the fitted tree model using tree-path-dependent feature perturbation and raw model output. For this binary classifier, the additive explanation is expressed on the raw margin (log-odds) scale:
+
+$$
+f(x)=\phi_0+\sum_{j=1}^{59}\phi_j(x),
+$$
+
+where $\phi_0$ is a reference output and $\phi_j(x)$ is the attribution associated with feature $j$ for observation $x$ [@lundberg2017]. Positive and negative attributions respectively increase and decrease the raw model score relative to that reference. They are not percentage-point changes in a calibrated probability of money laundering.
+
+A randomly selected subset of 5,000 test data points included just one positive instance – highlighting both the highly skewed data and random selection process. A further well balanced set of 400 test data points was also analyzed and included 100 instances of each of the four possible confusion matrix results. However, this second dataset does not reflect actual class proportions. For both datasets the largest absolute errors in reconstructing SHAP additivity were around 0.000025 and 0.000014 respectively, demonstrating that model outputs were well reproduced by the SHAP based attributions
+
+## Global and grouped feature importance
+
+Global importance was calculated using each encoded feature's mean absolute SHAP value. Summing these values within groups provides a descriptive measure of the relative magnitude of model attribution.
+
+![Grouped SHAP importance for historical and transaction-level predictors.](../reports/figures/shap/grouped_feature_importance.png){#fig-shap-group width=90% fig-align="center"}
+
+
+Historical predictors explained 63.17% of total mean absolute SHAP values and transactional predictors 36.83%. Sender, receiver and counterparty histories explained 29.16%, 17.04% and 16.97% respectively. Most highly ranked features were based on prior counterparties and eight of the top ten encoded features were historical. As previously noted, ACH was also important.
+
+Overall, models heavily utilized historical information. However, as mentioned, the importance percentages do not indicate how much of a model’s correct classifications are explained by any particular set of predictors and depend on both the data and corelated predictors used, as well as how predictors are encoded.
+
+## Classification outcomes and interactions
+
+The outcome-balanced sample allows comparison of feature contributions for correct and incorrect predictions.
+
+![Mean signed SHAP contributions by classification outcome, based on 100 observations per outcome.](../reports/figures/shap/classification_outcome_heatmap.png){#fig-outcomes width=95% fig-align="center"}
+
+The sender's average historical amount had a mean signed attribution of 1.617 among true positives and 0.735 among false negatives. ACH contributed positively to both true and false positives on average, illustrating that informative features can also influence incorrect alerts.
+
+SHAP interaction analysis on 200 observations evaluated 1,711 unique encoded feature pairs. Thirteen of the fifteen strongest pairs contained at least one historical predictor, suggesting the model uses behavioral information through interactions as well as individual predictors.
+
+![Exploratory SHAP interaction importance for the selected enhanced XGBoost model.](../reports/figures/shap/shap_interaction_importance.png){#fig-interactions width=90% fig-align="center"}
+
+Additional local explanations, dependence plots, and interaction results are available in the notebooks. SHAP is descriptive of the fitted model and does not establish criminal activity.
+
+# Discussion
+
+The initial comparison supports the research hypothesis: adding historical predictors improved AP and F1 across all three algorithms. This is consistent with research emphasizing sender and receiver histories, contextual information, and financial relationships [@jullum2020; @weber2019; @cardoso2022]. The larger improvements for tree models suggest nonlinear relationships may be important, while the SHAP results confirm substantial reliance on historical context within the selected model.
+
+Feature engineering was key to further optimizing models in this work. Optimized XGBoost achieved a higher AP of 0.4756 (from 0.4127), whilst an optimized ‘transactions only’ version achieved AP=0.0583. However, both models failed to successfully identify the majority of positive instances. As outlined above, different analysis effort vs. detection performance balances could be achieved using alternative decision thresholds. Again, there is no ‘perfect’ model for use.
+
+As noted earlier, historical variables did not improve AP over optimized base models in the later period. Models may have learnt patterns particular to either the data generating process and/or initial period analyzed. Overall, this work suggests that historical information can effectively augment current analysis practice, but does not demonstrate that it outperforms existing (rule-based) models, nor does it suggest that such information can replace manual analysis.
+
+# Limitations and Future Research
+
+**Synthetic data and external validity.** This data embodies key generator assumptions, such as a high proportion of positive examples in ACH. Real banking data differ from this and also lack complete labelling. Further, both the number and nature of data for the last 8 days of the 18 day period are insufficient to determine whether models are sufficiently stable for extended timeframes. Subsequent studies should utilize extended time frames and further test cases and (where permitted) actual banking data.
+
+**Sampling and operational evaluation.** Both negative class sampling and weighting altered the training data. Model scores were not calibrated. Neither are F1-based decision thresholds optimized to optimize search expenditure and notify resources and minimize areas requiring investigation. Additional work could investigate the effect of different sampling and weighting approaches, as well as model calibration and recall, for a given number of notifications.
+
+**Experimental controls.** Both sparse and enriched matrices may impact how ‘zero’ values are analyzed – especially by sparse aware boosting methods. To identify the role of past variables, a standardized matrix format would be useful. As model optimization was undertaken following analysis of initial test data, an independent test set is required to validate findings. Neither confidence intervals nor statistical tests were performed.
+
+**Feature coverage and explanations.**Features do not capture detailed information about graphs, nodes and patterns. Further work could explore these aspects (with appropriate time controls). Neither is SHAP causation and only one positive was present in the overall sample. Balanced explanations provide local information and are not generalized. Analyses using larger and/or subgrouped data together with examination of results over time would further assist understanding.
+
+# Conclusion
+
+Both pure and augmented supervised models were evaluated for AML simulation analysis across over 5 million IBM transactions. Historical information was used to improve both Area under the Precision-Recall curve (AP) and F1 for three models – Logistic Regression, Random Forest and XGBoost – during the main evaluation period.
+
+Following optimization, augmented XGBoost achieved the best AP (0.4756) and F1 (0.4953) and recognized 139.6% more ‘positive’ transactions and reduced false positives by 84.7% relative to optimized pure XGBoost. Further, 63.2% of the total SHAP values for the chosen model were associated with historical information.
+
+Whilst supporting the initial hypothesis for the main simulated dataset, considerable false negatives and variable results relating to distributional changes, together with recognized issues around using simulated data and optimizing models, prohibit further generalizations. However, this work provides a useful approach to assess the value of incorporating historical information to supplement transactional checks for AML, and provides a basis for further investigation.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
+
+
+
